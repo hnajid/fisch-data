@@ -1,7 +1,7 @@
 [
   {
-    "code": "NorthstarCrashed",
-    "reward": "Snowflake Bobber, 10 Northstar Bait, 15 Gingerbread Grub, 15 Mistletoe Cluster, Candy Cane Cluster (Lv 25+, until Dec 7 17:00 UTC)",
+    "code": "MerryFischmas3",
+    "reward": "Fischmas 3 event rewards",
     "status": "Active"
   },
   {
@@ -11,8 +11,13 @@
   },
   {
     "code": "scarlet",
-    "reward": "Scarlet skin for Nate's Blade",
+    "reward": "Scarlet skin for Nate's Blade (until Dec 15 16:00 UTC)",
     "status": "Active"
+  },
+  {
+    "code": "NorthstarCrashed",
+    "reward": "Expired",
+    "status": "Expired"
   },
   {
     "code": "AdventSoon",
