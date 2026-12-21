@@ -1,5 +1,10 @@
 [
   {
+    "code": "ImFreezing",
+    "reward": "250 Peppermints, 5 Northstar Bait, 30 Gingerbread Grub, 30 Mistletoe Cluster, 30 Candy Cane Cluster, Ice Bobber, Ice Title",
+    "status": "Active"
+  },
+  {
     "code": "MerryFischmas3",
     "reward": "Fischmas 3 event rewards",
     "status": "Active"
@@ -11,8 +16,8 @@
   },
   {
     "code": "scarlet",
-    "reward": "Scarlet skin for Nate's Blade (until Dec 15 16:00 UTC)",
-    "status": "Active"
+    "reward": "Expired",
+    "status": "Expired"
   },
   {
     "code": "NorthstarCrashed",
