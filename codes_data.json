@@ -5,8 +5,18 @@
     "status": "Active"
   },
   {
+    "code": "SaintNick",
+    "reward": "250 Peppermints, 30 Northstar Bait, 30 Gingerbread Grub, 30 Mistletoe Cluster, 30 Candy Cane Cluster, Bag of Gifts Bobber, Saint Nick Title",
+    "status": "Active"
+  },
+  {
     "code": "MerryFischmas3",
-    "reward": "Fischmas 3 event rewards",
+    "reward": "250 Peppermints, 15 Northstar Bait, 25 Gingerbread Grub, 25 Mistletoe Cluster, 25 Candy Cane Cluster, Snowman Title",
+    "status": "Active"
+  },
+  {
+    "code": "Chess",
+    "reward": "Chess Furniture for the Personal Aquarium",
     "status": "Active"
   },
   {
@@ -121,6 +131,631 @@
   },
   {
     "code": "FISCHFRIGHT2025",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "NickQandAStage10959",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ThanksFor5B",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "TemporarySubmarine",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "omoji",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "spookyomoji",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "MarianaIsGoingCrazy",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "LittleBudlingUpdate",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "PeaceLoveUnityRespect",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "SkycrestIsInTheSky",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "SkycrestNextWeek",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ShootingStars",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "CollectMyPufferfish",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "TheDeepIsVeryDeep",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "HarpoonGunsAreAwesome",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "SorryForShopShenanigans",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "HarpoonGunsNextWeek",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "Sorry4Delay",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "RoamingFishAndWaterPark",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "OllieAndFinWhale",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "DrylandsIsFire",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "HAPPY4TH",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "KingCrabstle",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "049andnickneedatan",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "FischIsTheBest",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "NickNate049492SnoStage105",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "TheDeepAwaitsForYou",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "AquariumCustomization",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "LivyatanAndCompanions",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ShadySorry",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "Shady",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "FOLK",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "HumpbackAndMegamouth",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "Sovereign",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "VenueTakeover",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "SLOPSKINSFORMIGUROD",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "YESIMBEINGFRTHISISTHEMAKHCODE",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "nickandsnothegoat",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "WrathOfOlympus",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "thisisaveryevilcode",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "wowyoufigureditout",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "EverturnForest",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "NewIslandSoon",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "StPatricks",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "JOUNCE",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "BIGGLE",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "SeventhOfMarch",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "JungleExpansion",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "CHUD",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "JungleExpansionSOON",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "NickNatestage105",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ValentinesOver",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "LunarNewYear",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ValentinesDay",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ValentinesSoon",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "Brinestorm",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "Tidefall",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "TradePlazaRevamp",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "TradeRevampSoon",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "UnguessableCode",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "BloopWhistle2",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "Astraeus",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "BorealPines",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "MerryFischmas2",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "FORAREASON",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ECLIPSEBLADE",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ALIENS",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ISITREALLYYOU?",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "DEVSLOPSKINS",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "FischmasSoon",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "Fischgiving",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ThanksgivingSoon",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "MerlinMystery",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "CultistLair",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "BigUpdateSoon",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "FischFrightPart2",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "FISCHFRIGHTSOON",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "FISCHANNIVERSARY",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "LOSTJUNGLE",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "LOSTJUNGLESOON",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "CAVERN",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ThankYou",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "SNOWBURROW",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "SUPPORTERDESTINY",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "METEOR",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "FISCHFEST",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "brick",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "SECONDARYENCHANT",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "OGNOLIFE",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "PERSONALAQUARIUMS",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "SORRY",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ROSES",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "EVENTFIXED",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "DAILYSHOP",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "DARKHEART",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "FRIENDXP",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "4THOFJULY",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "BROTHER",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ChangesComing",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "legomy",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "SORRYREWARD",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "THEKRAKEN",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "SORRYGUYS",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ATLANTEANSTORM",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "GOODBYEFISCHMAS",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "NewYear",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "1BVisits",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "FISCHMASDAY",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "NorthernExpedition",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ThankYouFollowers3",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "MERRYFISCHMAS",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ThankYouFollowers2",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "Advent",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "RFG",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "HeadStart",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "AncientIsle",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ThankYouFollowers",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "Prehistoric",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "TheDepths",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "100M",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "200K",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "SorryForDowntime",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "Scubaaaa",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "ThanksFor10Mil",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "SorryforShutdown",
+    "reward": "Expired",
+    "status": "Expired"
+  },
+  {
+    "code": "FischFright2024",
     "reward": "Expired",
     "status": "Expired"
   }

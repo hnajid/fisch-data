@@ -3,7 +3,12 @@
     "name": "Squid",
     "type": "Bait",
     "rarity": "Unusual",
-    "sources": ["Bait Crate", "Common Crate", "Quality Bait Crate"],
+    "sources": [
+      "Bait Crate",
+      "Common Crate",
+      "Metal Strongbox",
+      "Quality Bait Crate"
+    ],
     "preferredLuck": "105%",
     "universalLuck": "45%",
     "resilience": null,
@@ -14,7 +19,12 @@
     "name": "Seaweed",
     "type": "Bait",
     "rarity": "Unusual",
-    "sources": ["Bait Crate", "Common Crate", "Metal Strongbox", "Quality Bait Crate"],
+    "sources": [
+      "Bait Crate",
+      "Common Crate",
+      "Metal Strongbox",
+      "Quality Bait Crate"
+    ],
     "preferredLuck": "95%",
     "universalLuck": null,
     "resilience": "10%",
@@ -25,7 +35,12 @@
     "name": "Minnow",
     "type": "Bait",
     "rarity": "Unusual",
-    "sources": ["Bait Crate", "Common Crate", "Coral Geode", "Volcanic Geode"],
+    "sources": [
+      "Bait Crate",
+      "Common Crate",
+      "Coral Geode",
+      "Volcanic Geode"
+    ],
     "preferredLuck": "115%",
     "universalLuck": null,
     "resilience": "-10%",
@@ -36,7 +51,11 @@
     "name": "Magnet",
     "type": "Bait",
     "rarity": "Unusual",
-    "sources": ["Bait Crate", "Common Crate", "Metal Strongbox"],
+    "sources": [
+      "Bait Crate",
+      "Common Crate",
+      "Metal Strongbox"
+    ],
     "preferredLuck": "200%",
     "universalLuck": null,
     "resilience": null,
@@ -47,7 +66,9 @@
     "name": "Ember Berries",
     "type": "Bait",
     "rarity": "Unusual",
-    "sources": ["Tropical Bait Crate"],
+    "sources": [
+      "Tropical Bait Crate"
+    ],
     "preferredLuck": "120%",
     "universalLuck": "45%",
     "resilience": "15%",
@@ -58,7 +79,9 @@
     "name": "Lushrooms",
     "type": "Bait",
     "rarity": "Common",
-    "sources": ["Tropical Bait Crate"],
+    "sources": [
+      "Tropical Bait Crate"
+    ],
     "preferredLuck": "100%",
     "universalLuck": "20%",
     "resilience": "10%",
@@ -69,7 +92,12 @@
     "name": "Worm",
     "type": "Bait",
     "rarity": "Common",
-    "sources": ["Bait Crate", "Common Crate", "Metal Strongbox"],
+    "sources": [
+      "Bait Crate",
+      "Common Crate",
+      "Metal Strongbox",
+      "Personal Aquarium"
+    ],
     "preferredLuck": "75%",
     "universalLuck": null,
     "resilience": null,
@@ -80,7 +108,14 @@
     "name": "Maggot",
     "type": "Bait",
     "rarity": "Uncommon",
-    "sources": ["Bait Crate", "Common Crate", "Coral Geode", "Quality Bait Crate", "Volcanic Geode"],
+    "sources": [
+      "Bait Crate",
+      "Common Crate",
+      "Coral Geode",
+      "Metal Strongbox",
+      "Quality Bait Crate",
+      "Volcanic Geode"
+    ],
     "preferredLuck": "80%",
     "universalLuck": "35%",
     "resilience": null,
@@ -91,7 +126,10 @@
     "name": "Shrimp",
     "type": "Bait",
     "rarity": "Uncommon",
-    "sources": ["Bait Crate", "Common Crate"],
+    "sources": [
+      "Bait Crate",
+      "Common Crate"
+    ],
     "preferredLuck": "95%",
     "universalLuck": "25%",
     "resilience": "-5%",
@@ -102,7 +140,11 @@
     "name": "Coral",
     "type": "Bait",
     "rarity": "Unusual",
-    "sources": ["Coral Geode", "Metal Strongbox"],
+    "sources": [
+      "Coral Geode",
+      "Metal Strongbox",
+      "Personal Aquarium"
+    ],
     "preferredLuck": "100%",
     "universalLuck": null,
     "resilience": "20%",
@@ -110,72 +152,1737 @@
     "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/coral.png"
   },
   {
-
     "name": "Insect",
     "type": "Bait",
     "rarity": "Common",
-    "sources": ["Bait Crate", "Common Crate"],
+    "sources": [
+      "Bait Crate",
+      "Common Crate"
+    ],
     "preferredLuck": "75%",
     "universalLuck": null,
     "resilience": null,
     "lureSpeed": "5%",
     "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/insect.png"
-
   },
-
   {
-
     "name": "Garbage",
     "type": "Bait",
     "rarity": "Common",
-    "sources": ["Bait Crate", "Metal Strongbox"],
+    "sources": [
+      "Bait Crate",
+      "Metal Strongbox",
+      "Sunken Chests",
+      "Personal Aquarium"
+    ],
     "preferredLuck": null,
     "universalLuck": "-500%",
     "resilience": "50%",
     "lureSpeed": "-5%",
     "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/garbage.png"
-
   },
-
   {
-
     "name": "Gale Grub",
     "type": "Bait",
     "rarity": "Common",
-    "sources": ["Tropical Bait Crate"],
+    "sources": [
+      "Tropical Bait Crate"
+    ],
     "preferredLuck": "85%",
     "universalLuck": "-10%",
     "resilience": "-5%",
     "lureSpeed": "30%",
     "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/gale_grub.png"
-
   },
-
   {
-
     "name": "Flakes",
     "type": "Bait",
     "rarity": "Common",
-    "sources": ["Bait Crate", "Common Crate"],
+    "sources": [
+      "Bait Crate",
+      "Common Crate"
+    ],
     "preferredLuck": "85%",
     "universalLuck": null,
     "resilience": "-3%",
     "lureSpeed": "10%",
     "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/flakes.png"
-
   },
-
   {
-
     "name": "Bagel",
     "type": "Bait",
     "rarity": "Common",
-    "sources": ["Bait Crate", "Common Crate"],
+    "sources": [
+      "Bait Crate",
+      "Common Crate",
+      "Sunken Chests",
+      "Personal Aquarium"
+    ],
     "preferredLuck": "75%",
     "universalLuck": null,
     "resilience": "15%",
     "lureSpeed": null,
     "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/bagel.png"
-
+  },
+  {
+    "name": "Acidic Larva",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Purchasable from Axel",
+      "Axel's Second Quest"
+    ],
+    "preferredLuck": "330%",
+    "universalLuck": "15%",
+    "resilience": "25%",
+    "lureSpeed": "20%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/acidic_larva.webp"
+  },
+  {
+    "name": "Ant",
+    "type": "Bait",
+    "rarity": "Trash",
+    "sources": [
+      "Bait Catching"
+    ],
+    "preferredLuck": "90%",
+    "universalLuck": "5%",
+    "resilience": "-15%",
+    "lureSpeed": "-10%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/ant.webp"
+  },
+  {
+    "name": "Astrolure",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Merchandise"
+    ],
+    "preferredLuck": "175%",
+    "universalLuck": "60%",
+    "resilience": "60%",
+    "lureSpeed": "90%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/astrolure.webp"
+  },
+  {
+    "name": "Aurora Bait",
+    "type": "Bait",
+    "rarity": "Mythical",
+    "sources": [
+      "Codes",
+      "Rod Mastery Quest"
+    ],
+    "preferredLuck": "100%",
+    "universalLuck": "30%",
+    "resilience": "10%",
+    "lureSpeed": "-5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/aurora_bait.webp"
+  },
+  {
+    "name": "Barnacle Cluster",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Shady Crate",
+      "Purchasable from Bait Dealer"
+    ],
+    "preferredLuck": "172%",
+    "universalLuck": "125%",
+    "resilience": "-25%",
+    "lureSpeed": "45%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/barnacle_cluster.webp"
+  },
+  {
+    "name": "Beach Ball",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Beach Crate"
+    ],
+    "preferredLuck": "5%",
+    "universalLuck": "5%",
+    "resilience": null,
+    "lureSpeed": "150%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/beach_ball.webp"
+  },
+  {
+    "name": "Beached Pearl",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Purchasable from Shell Merchant"
+    ],
+    "preferredLuck": "250%",
+    "universalLuck": "300%",
+    "resilience": "30%",
+    "lureSpeed": "95%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/beached_pearl.webp"
+  },
+  {
+    "name": "Beetle Grub",
+    "type": "Bait",
+    "rarity": "Uncommon",
+    "sources": [
+      "Bait Catching"
+    ],
+    "preferredLuck": "70%",
+    "universalLuck": "15%",
+    "resilience": "5%",
+    "lureSpeed": "-5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/beetle_grub.webp"
+  },
+  {
+    "name": "Berry Vine",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Merchandise"
+    ],
+    "preferredLuck": "10%",
+    "universalLuck": "20%",
+    "resilience": null,
+    "lureSpeed": "10%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/berry_vine.webp"
+  },
+  {
+    "name": "Bio-Infused Coral",
+    "type": "Bait",
+    "rarity": "Legendary",
+    "sources": [
+      "Deep Tackle Box"
+    ],
+    "preferredLuck": "70%",
+    "universalLuck": "-15%",
+    "resilience": "10%",
+    "lureSpeed": "50%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/bio_infused_coral.webp"
+  },
+  {
+    "name": "Black Licorice",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Frightful Casket",
+      "Beatrix"
+    ],
+    "preferredLuck": "250%",
+    "universalLuck": "-65%",
+    "resilience": "50%",
+    "lureSpeed": "-5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/black_licorice.webp"
+  },
+  {
+    "name": "Blackwater Leech",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Shady Crate",
+      "Purchasable from Bait Dealer"
+    ],
+    "preferredLuck": "233%",
+    "universalLuck": "35%",
+    "resilience": "-5%",
+    "lureSpeed": "5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/blackwater_leech.webp"
+  },
+  {
+    "name": "Blue Ghost Firefly",
+    "type": "Bait",
+    "rarity": "Mythical",
+    "sources": [
+      "Bait Catching"
+    ],
+    "preferredLuck": "140%",
+    "universalLuck": "110%",
+    "resilience": "8%",
+    "lureSpeed": "35%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/blue_ghost_firefly.webp"
+  },
+  {
+    "name": "Boulder",
+    "type": "Bait",
+    "rarity": "Special",
+    "sources": [
+      "Purchasable from Black Market"
+    ],
+    "preferredLuck": "10%",
+    "universalLuck": "-100%",
+    "resilience": "200%",
+    "lureSpeed": "-40%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/boulder.webp"
+  },
+  {
+    "name": "Bread Crumbs",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Merchandise"
+    ],
+    "preferredLuck": "12%",
+    "universalLuck": "12%",
+    "resilience": "8%",
+    "lureSpeed": "8%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/bread_crumbs.webp"
+  },
+  {
+    "name": "Cacti Pulp",
+    "type": "Bait",
+    "rarity": "Legendary",
+    "sources": [
+      "Harvesting from Cacti in Drylands"
+    ],
+    "preferredLuck": "95%",
+    "universalLuck": "110%",
+    "resilience": "-5%",
+    "lureSpeed": "60%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/cacti_pulp.webp"
+  },
+  {
+    "name": "Candy Cane Cluster",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Holiday Bait Crate",
+      "Holiday Present",
+      "Northstar Present",
+      "Workshop Present"
+    ],
+    "preferredLuck": "120%",
+    "universalLuck": "50%",
+    "resilience": "15%",
+    "lureSpeed": "25%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/candy_cane_cluster.webp"
+  },
+  {
+    "name": "Candy Corn",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Frightful Crate"
+    ],
+    "preferredLuck": "150%",
+    "universalLuck": "90%",
+    "resilience": "-40%",
+    "lureSpeed": "80%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/candy_corn.webp"
+  },
+  {
+    "name": "Candy Corn Cluster",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Candy Corn Pack"
+    ],
+    "preferredLuck": "250%",
+    "universalLuck": "100%",
+    "resilience": "-50%",
+    "lureSpeed": "75%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/candy_corn_cluster.webp"
+  },
+  {
+    "name": "Carrot Sticks",
+    "type": "Bait",
+    "rarity": "Unusual",
+    "sources": [
+      "Purchasable from Dr. Monty"
+    ],
+    "preferredLuck": "500%",
+    "universalLuck": null,
+    "resilience": null,
+    "lureSpeed": null,
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/carrot_sticks.webp"
+  },
+  {
+    "name": "Centipede",
+    "type": "Bait",
+    "rarity": "Legendary",
+    "sources": [
+      "Bait Catching"
+    ],
+    "preferredLuck": "200%",
+    "universalLuck": "60%",
+    "resilience": "-10%",
+    "lureSpeed": "20%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/centipede.webp"
+  },
+  {
+    "name": "Chitin Pellets",
+    "type": "Bait",
+    "rarity": "Common",
+    "sources": [
+      "Aquatic Tackle Box"
+    ],
+    "preferredLuck": "78%",
+    "universalLuck": "35%",
+    "resilience": "35%",
+    "lureSpeed": "5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/chitin_pellets.webp"
+  },
+  {
+    "name": "Chocolate Fish",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [],
+    "preferredLuck": "200%",
+    "universalLuck": "150%",
+    "resilience": "15%",
+    "lureSpeed": "20%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/chocolate_fish.webp"
+  },
+  {
+    "name": "Clover Cluster",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Codes",
+      "Lucky Chests",
+      "Shamrock Seas NPCs' Quest"
+    ],
+    "preferredLuck": "220%",
+    "universalLuck": "170%",
+    "resilience": "5%",
+    "lureSpeed": "25%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/clover_cluster.webp"
+  },
+  {
+    "name": "Coal",
+    "type": "Bait",
+    "rarity": "Rare",
+    "sources": [
+      "Volcanic Geode"
+    ],
+    "preferredLuck": "95%",
+    "universalLuck": null,
+    "resilience": "-10%",
+    "lureSpeed": null,
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/coal.webp"
+  },
+  {
+    "name": "Colossal Ink Bait",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Merchandise"
+    ],
+    "preferredLuck": "150%",
+    "universalLuck": "150%",
+    "resilience": "40%",
+    "lureSpeed": "5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/colossal_ink_bait.webp"
+  },
+  {
+    "name": "Cookie Crumble",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Jolly Bait Crate",
+      "Present",
+      "Santa's Present",
+      "Snowy Present"
+    ],
+    "preferredLuck": "320%",
+    "universalLuck": "190%",
+    "resilience": "15%",
+    "lureSpeed": "35%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/cookie_crumble.webp"
+  },
+  {
+    "name": "Coral Pearl",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Codes",
+      "Sunshell Merchant",
+      "Shoreline"
+    ],
+    "preferredLuck": "55%",
+    "universalLuck": "190%",
+    "resilience": "20%",
+    "lureSpeed": "45%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/coral_pearl.webp"
+  },
+  {
+    "name": "Corn",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Candy Corn Pack"
+    ],
+    "preferredLuck": "10%",
+    "universalLuck": "3%",
+    "resilience": null,
+    "lureSpeed": "2%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/corn.webp"
+  },
+  {
+    "name": "Corvid Algae",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Merchandise"
+    ],
+    "preferredLuck": "350%",
+    "universalLuck": "350%",
+    "resilience": "5%",
+    "lureSpeed": "20%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/corvid_algae.webp"
+  },
+  {
+    "name": "Cotton Candy Pieces",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Coastal Crate",
+      "Codes"
+    ],
+    "preferredLuck": "55%",
+    "universalLuck": "10%",
+    "resilience": "-5%",
+    "lureSpeed": "100%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/cotton_candy_pieces.webp"
+  },
+  {
+    "name": "Cranberry Cluster",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Bountiful Bait Crate"
+    ],
+    "preferredLuck": "70%",
+    "universalLuck": "90%",
+    "resilience": "-5%",
+    "lureSpeed": "60%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/cranberry_cluster.webp"
+  },
+  {
+    "name": "Crawlurion",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Merchandise"
+    ],
+    "preferredLuck": "25%",
+    "universalLuck": "30%",
+    "resilience": "10%",
+    "lureSpeed": "10%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/crawlurion.webp"
+  },
+  {
+    "name": "Cricket",
+    "type": "Bait",
+    "rarity": "Unusual",
+    "sources": [
+      "Bait Catching"
+    ],
+    "preferredLuck": "90%",
+    "universalLuck": "25%",
+    "resilience": null,
+    "lureSpeed": "10%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/cricket.webp"
+  },
+  {
+    "name": "Crustacean Mix",
+    "type": "Bait",
+    "rarity": "Rare",
+    "sources": [
+      "Deep Tackle Box"
+    ],
+    "preferredLuck": "90%",
+    "universalLuck": "65%",
+    "resilience": "5%",
+    "lureSpeed": "15%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/crustacean_mix.webp"
+  },
+  {
+    "name": "Crystal Bananas",
+    "type": "Bait",
+    "rarity": "Rare",
+    "sources": [
+      "Tropical Bait Crate"
+    ],
+    "preferredLuck": "150%",
+    "universalLuck": "90%",
+    "resilience": "25%",
+    "lureSpeed": null,
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/crystal_bananas.webp"
+  },
+  {
+    "name": "Cupcakes",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "2nd Anniversary",
+      "Codes"
+    ],
+    "preferredLuck": "100%",
+    "universalLuck": "40%",
+    "resilience": "15%",
+    "lureSpeed": "-5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/cupcakes.webp"
+  },
+  {
+    "name": "Deep Coral",
+    "type": "Bait",
+    "rarity": "Legendary",
+    "sources": [
+      "Coral Geode",
+      "Personal Aquarium"
+    ],
+    "preferredLuck": "150%",
+    "universalLuck": "-10%",
+    "resilience": "50%",
+    "lureSpeed": null,
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/deep_coral.webp"
+  },
+  {
+    "name": "Dragonfly",
+    "type": "Bait",
+    "rarity": "Exotic",
+    "sources": [
+      "Bait Catching"
+    ],
+    "preferredLuck": "160%",
+    "universalLuck": "50%",
+    "resilience": "-5%",
+    "lureSpeed": "25%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/dragonfly.webp"
+  },
+  {
+    "name": "Earthworm",
+    "type": "Bait",
+    "rarity": "Common",
+    "sources": [
+      "Bait Catching"
+    ],
+    "preferredLuck": "60%",
+    "universalLuck": "10%",
+    "resilience": "20%",
+    "lureSpeed": "-15%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/earthworm.webp"
+  },
+  {
+    "name": "Firefly",
+    "type": "Bait",
+    "rarity": "Common",
+    "sources": [
+      "Bait Catching"
+    ],
+    "preferredLuck": "80%",
+    "universalLuck": "20%",
+    "resilience": "5%",
+    "lureSpeed": "5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/firefly.webp"
+  },
+  {
+    "name": "Fischversation Hearts",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Fischversation Hearts Box"
+    ],
+    "preferredLuck": "200%",
+    "universalLuck": "150%",
+    "resilience": "15%",
+    "lureSpeed": "20%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/fischversation_hearts.webp"
+  },
+  {
+    "name": "Fish Head",
+    "type": "Bait",
+    "rarity": "Legendary",
+    "sources": [
+      "Bait Crate",
+      "Metal Strongbox",
+      "Quality Bait Crate"
+    ],
+    "preferredLuck": "150%",
+    "universalLuck": null,
+    "resilience": "-10%",
+    "lureSpeed": "10%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/fish_head.webp"
+  },
+  {
+    "name": "Frostnova Bait",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Codes"
+    ],
+    "preferredLuck": "120%",
+    "universalLuck": "150%",
+    "resilience": "50%",
+    "lureSpeed": "35%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/frostnova_bait.webp"
+  },
+  {
+    "name": "Fruitcake Flakes",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Jolly Bait Crate",
+      "Present",
+      "Santa's Present",
+      "Snowy Present"
+    ],
+    "preferredLuck": "135%",
+    "universalLuck": "180%",
+    "resilience": "50%",
+    "lureSpeed": "15%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/fruitcake_flakes.webp"
+  },
+  {
+    "name": "Gingerbread Grub",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Holiday Bait Crate",
+      "Holiday Present",
+      "Northstar Present",
+      "Workshop Present"
+    ],
+    "preferredLuck": "120%",
+    "universalLuck": "55%",
+    "resilience": "5%",
+    "lureSpeed": "20%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/gingerbread_grub.webp"
+  },
+  {
+    "name": "Glass Beetle",
+    "type": "Bait",
+    "rarity": "Rare",
+    "sources": [
+      "Personal Aquarium"
+    ],
+    "preferredLuck": "125%",
+    "universalLuck": "-80%",
+    "resilience": "30%",
+    "lureSpeed": "30%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/glass_beetle.webp"
+  },
+  {
+    "name": "Glitched Beetle",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Draven's Fourth Quest"
+    ],
+    "preferredLuck": "500%",
+    "universalLuck": null,
+    "resilience": null,
+    "lureSpeed": null,
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/glitched_beetle.webp"
+  },
+  {
+    "name": "Glowworm",
+    "type": "Bait",
+    "rarity": "Secret",
+    "sources": [
+      "Bait Catching",
+      "Personal Aquarium"
+    ],
+    "preferredLuck": "300%",
+    "universalLuck": "100%",
+    "resilience": "5%",
+    "lureSpeed": "15%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/glowworm.webp"
+  },
+  {
+    "name": "Gobstopper",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Frightful Crate"
+    ],
+    "preferredLuck": "300%",
+    "universalLuck": "150%",
+    "resilience": "100%",
+    "lureSpeed": "-50%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/gobstopper.webp"
+  },
+  {
+    "name": "Golden Coin",
+    "type": "Bait",
+    "rarity": "Special",
+    "sources": [
+      "Admin Bait Crate",
+      "Admin Crate",
+      "Shady Crate",
+      "Purchasable from Black Market"
+    ],
+    "preferredLuck": "300%",
+    "universalLuck": "300%",
+    "resilience": null,
+    "lureSpeed": null,
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/golden_coin.webp"
+  },
+  {
+    "name": "Golden Shrimp Bait",
+    "type": "Bait",
+    "rarity": "Secret",
+    "sources": [
+      "Purchasable from Lars for 50,000C$"
+    ],
+    "preferredLuck": "150%",
+    "universalLuck": "150%",
+    "resilience": "10%",
+    "lureSpeed": "15%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/golden_shrimp_bait.webp"
+  },
+  {
+    "name": "Golden Tentacle",
+    "type": "Bait",
+    "rarity": "Special",
+    "sources": [
+      "Cursed Egg",
+      "Faberge Egg",
+      "Codes"
+    ],
+    "preferredLuck": "150%",
+    "universalLuck": "140%",
+    "resilience": "20%",
+    "lureSpeed": "50%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/golden_tentacle.webp"
+  },
+  {
+    "name": "Golden Worm",
+    "type": "Bait",
+    "rarity": "Exotic",
+    "sources": [
+      "Personal Aquarium"
+    ],
+    "preferredLuck": "200%",
+    "universalLuck": "100%",
+    "resilience": "45%",
+    "lureSpeed": "20%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/golden_worm.webp"
+  },
+  {
+    "name": "Gombak Bent-Winged Firefly",
+    "type": "Bait",
+    "rarity": "Secret",
+    "sources": [
+      "Bait Catching"
+    ],
+    "preferredLuck": "180%",
+    "universalLuck": "150%",
+    "resilience": "10%",
+    "lureSpeed": "55%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/gombak_bent_winged_firefly.webp"
+  },
+  {
+    "name": "Gourd Bites",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Bountiful Bait Crate"
+    ],
+    "preferredLuck": "100%",
+    "universalLuck": "80%",
+    "resilience": "35%",
+    "lureSpeed": "10%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/gourd_bites.webp"
+  },
+  {
+    "name": "Gummy Fish",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Frightful Crate"
+    ],
+    "preferredLuck": "130%",
+    "universalLuck": "85%",
+    "resilience": "-5%",
+    "lureSpeed": "30%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/gummy_fish.webp"
+  },
+  {
+    "name": "Gurt Flakes",
+    "type": "Bait",
+    "rarity": "Special",
+    "sources": [
+      "Black Market"
+    ],
+    "preferredLuck": "1000%",
+    "universalLuck": "100%",
+    "resilience": "50%",
+    "lureSpeed": "50%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/gurt_flakes.webp"
+  },
+  {
+    "name": "Hallow-Pop",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Frightful Crate"
+    ],
+    "preferredLuck": "155%",
+    "universalLuck": "65%",
+    "resilience": "10%",
+    "lureSpeed": "30%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/hallow_pop.webp"
+  },
+  {
+    "name": "Hangman's Hook",
+    "type": "Bait",
+    "rarity": "Mythical",
+    "sources": [
+      "Codes",
+      "Captain Neptune's Quest",
+      "Pirate Factions' quests"
+    ],
+    "preferredLuck": "150%",
+    "universalLuck": "35%",
+    "resilience": "20%",
+    "lureSpeed": "-5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/hangmans_hook.webp"
+  },
+  {
+    "name": "Holly Berry",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Festive Bait Crate",
+      "Codes"
+    ],
+    "preferredLuck": "80%",
+    "universalLuck": "30%",
+    "resilience": "10%",
+    "lureSpeed": "-5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/holly_berry.webp"
+  },
+  {
+    "name": "Hourglass Bait",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Merchandise"
+    ],
+    "preferredLuck": "150%",
+    "universalLuck": "150%",
+    "resilience": "40%",
+    "lureSpeed": "5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/hourglass_bait.webp"
+  },
+  {
+    "name": "Icy Fisch'n Dots",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Coastal Crate",
+      "Codes",
+      "Bonfire Blake"
+    ],
+    "preferredLuck": "75%",
+    "universalLuck": "-5%",
+    "resilience": "50%",
+    "lureSpeed": "10%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/icy_fischn_dots.webp"
+  },
+  {
+    "name": "Instant Catcher",
+    "type": "Bait",
+    "rarity": "Legendary",
+    "sources": [
+      "Bait Crate",
+      "Coral Geode",
+      "Metal Strongbox",
+      "Quality Bait Crate",
+      "Volcanic Geode"
+    ],
+    "preferredLuck": null,
+    "universalLuck": "-20%",
+    "resilience": "-15%",
+    "lureSpeed": "65%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/instant_catcher.webp"
+  },
+  {
+    "name": "Kraken Tentacle",
+    "type": "Bait",
+    "rarity": "Exotic",
+    "sources": [
+      "Codes",
+      "Captain Neptune's Quest",
+      "Message In a Bottle Quest",
+      "Catching The Kraken",
+      "Catching an Ancient Kraken"
+    ],
+    "preferredLuck": "100%",
+    "universalLuck": "110%",
+    "resilience": "15%",
+    "lureSpeed": "35%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/kraken_tentacle.webp"
+  },
+  {
+    "name": "Krill",
+    "type": "Bait",
+    "rarity": "Uncommon",
+    "sources": [
+      "Codes",
+      "Purchasable at Snowcap Island"
+    ],
+    "preferredLuck": "90%",
+    "universalLuck": "35%",
+    "resilience": "-5%",
+    "lureSpeed": "15%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/krill.webp"
+  },
+  {
+    "name": "Lagoon Leech",
+    "type": "Bait",
+    "rarity": "Rare",
+    "sources": [
+      "Tropical Bait Crate"
+    ],
+    "preferredLuck": "75%",
+    "universalLuck": "-10%",
+    "resilience": "20%",
+    "lureSpeed": "15%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/lagoon_leech.webp"
+  },
+  {
+    "name": "Licorice",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Frightful Casket",
+      "Beatrix"
+    ],
+    "preferredLuck": "120%",
+    "universalLuck": "50%",
+    "resilience": "10%",
+    "lureSpeed": "20%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/licorice.webp"
+  },
+  {
+    "name": "Loopy Five Firefly",
+    "type": "Bait",
+    "rarity": "Legendary",
+    "sources": [
+      "Bait Catching"
+    ],
+    "preferredLuck": "120%",
+    "universalLuck": "80%",
+    "resilience": "5%",
+    "lureSpeed": "40%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/loopy_five_firefly.webp"
+  },
+  {
+    "name": "Lucky",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [],
+    "preferredLuck": "200%",
+    "universalLuck": "150%",
+    "resilience": "15%",
+    "lureSpeed": "20%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/lucky.webp"
+  },
+  {
+    "name": "Luminous Flakes",
+    "type": "Bait",
+    "rarity": "Mythical",
+    "sources": [
+      "Deep Tackle Box"
+    ],
+    "preferredLuck": "135%",
+    "universalLuck": "60%",
+    "resilience": "-3%",
+    "lureSpeed": "40%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/luminous_flakes.webp"
+  },
+  {
+    "name": "Luminous Larva",
+    "type": "Bait",
+    "rarity": "Exotic",
+    "sources": [
+      "Metal Strongbox",
+      "Tropical Bait Crate",
+      "Treasure Chest",
+      "Challenges"
+    ],
+    "preferredLuck": "200%",
+    "universalLuck": "125%",
+    "resilience": "40%",
+    "lureSpeed": "10%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/luminous_larva.webp"
+  },
+  {
+    "name": "Marshmallow Chicks",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Codes"
+    ],
+    "preferredLuck": "320%",
+    "universalLuck": "190%",
+    "resilience": "5%",
+    "lureSpeed": "35%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/marshmallow_chicks.webp"
+  },
+  {
+    "name": "Meteor",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [],
+    "preferredLuck": "55%",
+    "universalLuck": "65%",
+    "resilience": "100%",
+    "lureSpeed": "10%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/meteor.webp"
+  },
+  {
+    "name": "Mini Pinecones",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Thankful Bait Crate"
+    ],
+    "preferredLuck": "150%",
+    "universalLuck": "70%",
+    "resilience": "40%",
+    "lureSpeed": "20%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/mini_pinecones.webp"
+  },
+  {
+    "name": "Mist Worms",
+    "type": "Bait",
+    "rarity": "Legendary",
+    "sources": [
+      "Tropical Bait Crate",
+      "Personal Aquarium"
+    ],
+    "preferredLuck": "100%",
+    "universalLuck": "80%",
+    "resilience": "25%",
+    "lureSpeed": "20%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/mist_worms.webp"
+  },
+  {
+    "name": "Mistletoe Cluster",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Holiday Bait Crate",
+      "Holiday Present",
+      "Northstar Present",
+      "Workshop Present"
+    ],
+    "preferredLuck": "140%",
+    "universalLuck": "75%",
+    "resilience": null,
+    "lureSpeed": "40%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/mistletoe_cluster.webp"
+  },
+  {
+    "name": "Moonhaze",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Merchandise"
+    ],
+    "preferredLuck": "225%",
+    "universalLuck": "230%",
+    "resilience": "5%",
+    "lureSpeed": "60%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/moonhaze.webp"
+  },
+  {
+    "name": "Nectar",
+    "type": "Bait",
+    "rarity": "Unusual",
+    "sources": [
+      "Fishing in Nectar Den",
+      "Opening Flowers",
+      "Tropical Toucan",
+      "Sweet-Stinger"
+    ],
+    "preferredLuck": "500%",
+    "universalLuck": "-100%",
+    "resilience": null,
+    "lureSpeed": "30%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/nectar.webp"
+  },
+  {
+    "name": "Neuro Slug",
+    "type": "Bait",
+    "rarity": "Legendary",
+    "sources": [
+      "Personal Aquarium"
+    ],
+    "preferredLuck": "90%",
+    "universalLuck": "100%",
+    "resilience": "60%",
+    "lureSpeed": "-20%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/neuro_slug.webp"
+  },
+  {
+    "name": "Night Shrimp",
+    "type": "Bait",
+    "rarity": "Legendary",
+    "sources": [
+      "Coral Geode",
+      "Metal Strongbox",
+      "Quality Bait Crate",
+      "Volcanic Geode"
+    ],
+    "preferredLuck": "200%",
+    "universalLuck": "90%",
+    "resilience": null,
+    "lureSpeed": "15%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/night_shrimp.webp"
+  },
+  {
+    "name": "Nightmare Larva",
+    "type": "Bait",
+    "rarity": "Mythical",
+    "sources": [
+      "Personal Aquarium"
+    ],
+    "preferredLuck": "120%",
+    "universalLuck": "35%",
+    "resilience": "25%",
+    "lureSpeed": "25%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/nightmare_larva.webp"
+  },
+  {
+    "name": "Noctic Larva",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Merchandise"
+    ],
+    "preferredLuck": "300%",
+    "universalLuck": "250%",
+    "resilience": "35%",
+    "lureSpeed": "45%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/noctic_larva.webp"
+  },
+  {
+    "name": "Northstar Bait",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Northstar Present"
+    ],
+    "preferredLuck": "100%",
+    "universalLuck": "160%",
+    "resilience": "10%",
+    "lureSpeed": "40%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/northstar_bait.webp"
+  },
+  {
+    "name": "Nullbit",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Merchandise"
+    ],
+    "preferredLuck": "120%",
+    "universalLuck": "120%",
+    "resilience": "-20%",
+    "lureSpeed": "60%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/nullbit.webp"
+  },
+  {
+    "name": "Obsidian-Bone",
+    "type": "Bait",
+    "rarity": "Exotic",
+    "sources": [
+      "Purchasable at the Scoria Reach"
+    ],
+    "preferredLuck": "250%",
+    "universalLuck": "180%",
+    "resilience": "55%",
+    "lureSpeed": "-5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/obsidian_bone.webp"
+  },
+  {
+    "name": "Part",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Purchasable from BasePart",
+      "BasePart's First Quest",
+      "BasePart's Second Quest"
+    ],
+    "preferredLuck": null,
+    "universalLuck": null,
+    "resilience": null,
+    "lureSpeed": null,
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/part.webp"
+  },
+  {
+    "name": "Peppermint Worm",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Festive Bait Crate",
+      "Codes"
+    ],
+    "preferredLuck": "50%",
+    "universalLuck": "30%",
+    "resilience": "20%",
+    "lureSpeed": "-5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/peppermint_worm.webp"
+  },
+  {
+    "name": "Phantom Leech",
+    "type": "Bait",
+    "rarity": "Rare",
+    "sources": [
+      "Personal Aquarium"
+    ],
+    "preferredLuck": "105%",
+    "universalLuck": "30%",
+    "resilience": "25%",
+    "lureSpeed": "10%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/phantom_leech.webp"
+  },
+  {
+    "name": "Phosphor Jelly",
+    "type": "Bait",
+    "rarity": "Exotic",
+    "sources": [
+      "Aquatic Tackle Box"
+    ],
+    "preferredLuck": "295%",
+    "universalLuck": "210%",
+    "resilience": "-20%",
+    "lureSpeed": "-10%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/phosphor_jelly.webp"
+  },
+  {
+    "name": "Pumpkin Pie Bits",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Thankful Bait Crate"
+    ],
+    "preferredLuck": "100%",
+    "universalLuck": "80%",
+    "resilience": "35%",
+    "lureSpeed": "10%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/pumpkin_pie_bits.webp"
+  },
+  {
+    "name": "Pumpkin Pieces",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Bountiful Bait Crate"
+    ],
+    "preferredLuck": "120%",
+    "universalLuck": "150%",
+    "resilience": "50%",
+    "lureSpeed": "5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/pumpkin_pieces.webp"
+  },
+  {
+    "name": "Rapid Catcher",
+    "type": "Bait",
+    "rarity": "Rare",
+    "sources": [
+      "Bait Crate",
+      "Common Crate",
+      "Coral Geode",
+      "Metal Strongbox",
+      "Quality Bait Crate",
+      "Volcanic Geode",
+      "Sunken Chests"
+    ],
+    "preferredLuck": null,
+    "universalLuck": null,
+    "resilience": "-15%",
+    "lureSpeed": "35%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/rapid_catcher.webp"
+  },
+  {
+    "name": "Sapphire Krill",
+    "type": "Bait",
+    "rarity": "Mythical",
+    "sources": [
+      "Tropical Bait Crate"
+    ],
+    "preferredLuck": "150%",
+    "universalLuck": "125%",
+    "resilience": "40%",
+    "lureSpeed": "5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/sapphire_krill.webp"
+  },
+  {
+    "name": "Shady Larva",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Shady Crate",
+      "Purchasable from Bait Dealer"
+    ],
+    "preferredLuck": "350%",
+    "universalLuck": "200%",
+    "resilience": "-20%",
+    "lureSpeed": "20%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/shady_larva.webp"
+  },
+  {
+    "name": "Shark Head",
+    "type": "Bait",
+    "rarity": "Mythical",
+    "sources": [
+      "Metal Strongbox",
+      "Quality Bait Crate",
+      "Sunken Chests",
+      "Personal Aquarium"
+    ],
+    "preferredLuck": "225%",
+    "universalLuck": "30%",
+    "resilience": "10%",
+    "lureSpeed": "-5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/shark_head.webp"
+  },
+  {
+    "name": "Singularity",
+    "type": "Bait",
+    "rarity": "Special",
+    "sources": [
+      "Admin Bait Crate",
+      "Admin Crate",
+      "Shady Crate",
+      "Purchasable from Black Market"
+    ],
+    "preferredLuck": null,
+    "universalLuck": null,
+    "resilience": "150%",
+    "lureSpeed": "-20%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/singularity.webp"
+  },
+  {
+    "name": "Small Pebbles",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Merchandise"
+    ],
+    "preferredLuck": "10%",
+    "universalLuck": "20%",
+    "resilience": "5%",
+    "lureSpeed": "5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/small_pebbles.webp"
+  },
+  {
+    "name": "Snail",
+    "type": "Bait",
+    "rarity": "Rare",
+    "sources": [
+      "Bait Catching"
+    ],
+    "preferredLuck": "80%",
+    "universalLuck": "-30%",
+    "resilience": "30%",
+    "lureSpeed": "-20%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/snail.webp"
+  },
+  {
+    "name": "Snare",
+    "type": "Bait",
+    "rarity": "Secret",
+    "sources": [
+      "Holladay's First Quest",
+      "Musical fish"
+    ],
+    "preferredLuck": "125%",
+    "universalLuck": "-10%",
+    "resilience": "-20%",
+    "lureSpeed": "80%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/snare.webp"
+  },
+  {
+    "name": "Sour Gummy Worm",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Xtra Sour Gummy Pack"
+    ],
+    "preferredLuck": "195%",
+    "universalLuck": "85%",
+    "resilience": "-20%",
+    "lureSpeed": "40%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/sour_gummy_worm.webp"
+  },
+  {
+    "name": "Sour Jelly Candy",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Frightful Casket",
+      "Beatrix"
+    ],
+    "preferredLuck": "200%",
+    "universalLuck": "95%",
+    "resilience": "-10%",
+    "lureSpeed": "40%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/sour_jelly_candy.webp"
+  },
+  {
+    "name": "Stag Beetle",
+    "type": "Bait",
+    "rarity": "Mythical",
+    "sources": [
+      "Bait Catching",
+      "Jungle Adventurer's Quest"
+    ],
+    "preferredLuck": "120%",
+    "universalLuck": "35%",
+    "resilience": "-5%",
+    "lureSpeed": "35%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/stag_beetle.webp"
+  },
+  {
+    "name": "Star",
+    "type": "Bait",
+    "rarity": "Special",
+    "sources": [
+      "Admin Bait Crate",
+      "Admin Crate",
+      "Shady Crate",
+      "Purchasable from Black Market"
+    ],
+    "preferredLuck": "120%",
+    "universalLuck": "120%",
+    "resilience": "-10%",
+    "lureSpeed": "80%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/star.webp"
+  },
+  {
+    "name": "Starlight Worm",
+    "type": "Bait",
+    "rarity": "Secret",
+    "sources": [
+      "Felina's Fourth Quest",
+      "Seraphel's Fourth Quest",
+      "Angler"
+    ],
+    "preferredLuck": "300%",
+    "universalLuck": "100%",
+    "resilience": "15%",
+    "lureSpeed": "30%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/starlight_worm.webp"
+  },
+  {
+    "name": "Stud Bait",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [],
+    "preferredLuck": "150%",
+    "universalLuck": "40%",
+    "resilience": "20%",
+    "lureSpeed": "50%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/stud_bait.webp"
+  },
+  {
+    "name": "Stuffing Pieces",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Thankful Bait Crate"
+    ],
+    "preferredLuck": "120%",
+    "universalLuck": "180%",
+    "resilience": "-5%",
+    "lureSpeed": "20%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/stuffing_pieces.webp"
+  },
+  {
+    "name": "Super Flakes",
+    "type": "Bait",
+    "rarity": "Rare",
+    "sources": [
+      "Bait Crate",
+      "Coral Geode",
+      "Metal Strongbox",
+      "Quality Bait Crate",
+      "Volcanic Geode",
+      "Sunken Chests"
+    ],
+    "preferredLuck": "200%",
+    "universalLuck": "70%",
+    "resilience": "-15%",
+    "lureSpeed": null,
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/super_flakes.webp"
+  },
+  {
+    "name": "Taco",
+    "type": "Bait",
+    "rarity": "Special",
+    "sources": [
+      "Admin Bait Crate",
+      "Admin Crate",
+      "Shady Crate",
+      "Purchasable from Black Market"
+    ],
+    "preferredLuck": "100%",
+    "universalLuck": "100%",
+    "resilience": "-20%",
+    "lureSpeed": "100%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/taco.webp"
+  },
+  {
+    "name": "Taffy Pieces",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Frightful Casket",
+      "Beatrix"
+    ],
+    "preferredLuck": "175%",
+    "universalLuck": "80%",
+    "resilience": null,
+    "lureSpeed": "35%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/taffy_pieces.webp"
+  },
+  {
+    "name": "Thorn Cluster",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Oliver's Quest",
+      "Codes"
+    ],
+    "preferredLuck": "350%",
+    "universalLuck": "70%",
+    "resilience": "65%",
+    "lureSpeed": "15%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/thorn_cluster.webp"
+  },
+  {
+    "name": "Toxic Jelly Core",
+    "type": "Bait",
+    "rarity": "Legendary",
+    "sources": [
+      "Personal Aquarium"
+    ],
+    "preferredLuck": "180%",
+    "universalLuck": "90%",
+    "resilience": "35%",
+    "lureSpeed": "-5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/toxic_jelly_core.webp"
+  },
+  {
+    "name": "Trench Grubs",
+    "type": "Bait",
+    "rarity": "Uncommon",
+    "sources": [
+      "Aquatic Tackle Box"
+    ],
+    "preferredLuck": "50%",
+    "universalLuck": "10%",
+    "resilience": "5%",
+    "lureSpeed": "10%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/trench_grubs.webp"
+  },
+  {
+    "name": "Tropical Fruit Mix",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Coastal Crate",
+      "Codes",
+      "Bonfire Blake"
+    ],
+    "preferredLuck": "85%",
+    "universalLuck": "50%",
+    "resilience": "15%",
+    "lureSpeed": "50%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/tropical_fruit_mix.webp"
+  },
+  {
+    "name": "Truffle Worm",
+    "type": "Bait",
+    "rarity": "Legendary",
+    "sources": [
+      "Coral Geode",
+      "Kraken Egg",
+      "Megalodon Egg",
+      "Orca Egg",
+      "Volcanic Geode",
+      "Whale Egg",
+      "Treasure Chests",
+      "Eggs"
+    ],
+    "preferredLuck": "300%",
+    "universalLuck": null,
+    "resilience": null,
+    "lureSpeed": "-10%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/truffle_worm.webp"
+  },
+  {
+    "name": "Tryhard Worm",
+    "type": "Bait",
+    "rarity": "Special",
+    "sources": [
+      "RoRed's Third Quest",
+      "Purchasable from Black Market"
+    ],
+    "preferredLuck": "5000%",
+    "universalLuck": null,
+    "resilience": "65%",
+    "lureSpeed": "45%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/tryhard_worm.webp"
+  },
+  {
+    "name": "UFO",
+    "type": "Bait",
+    "rarity": "Special",
+    "sources": [
+      "Admin Bait Crate",
+      "Admin Crate",
+      "Shady Crate",
+      "Purchasable from Black Market"
+    ],
+    "preferredLuck": "110%",
+    "universalLuck": "177%",
+    "resilience": "70%",
+    "lureSpeed": "77%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/ufo.webp"
+  },
+  {
+    "name": "Umbrella",
+    "type": "Bait",
+    "rarity": "Limited",
+    "sources": [
+      "Beach Crate"
+    ],
+    "preferredLuck": "125%",
+    "universalLuck": "50%",
+    "resilience": "30%",
+    "lureSpeed": "50%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/umbrella.webp"
+  },
+  {
+    "name": "Weird Algae",
+    "type": "Bait",
+    "rarity": "Legendary",
+    "sources": [
+      "Metal Strongbox",
+      "Quality Bait Crate",
+      "Treasure Chests"
+    ],
+    "preferredLuck": "200%",
+    "universalLuck": "200%",
+    "resilience": null,
+    "lureSpeed": "-35%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/weird_algae.webp"
+  },
+  {
+    "name": "Whale Bait",
+    "type": "Bait",
+    "rarity": "Legendary",
+    "sources": [
+      "Purchasable from Lars for 25,000C$"
+    ],
+    "preferredLuck": "180%",
+    "universalLuck": "20%",
+    "resilience": "30%",
+    "lureSpeed": "-5%",
+    "imageURL": "https://raw.githubusercontent.com/hnajid/fisch-data/main/images/baits/whale_bait.webp"
   }
 ]

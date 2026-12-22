@@ -1,38 +1,3737 @@
 [
   {
     "name": "Golden",
-    "rarity": "Rare",
+    "rarity": "Mutation",
     "multiplier": "x2 Value",
-    "effect": "Increases fish value",
-    "bestFor": "Profit farming",
-    "description": "Golden fish are more valuable and sell for higher prices.",
+    "effect": "Multiplies sell value by 2×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Golden is a Mutation which multiplies a Fish's sell value by 2×.",
     "icon": "🏆"
   },
   {
     "name": "Shiny",
-    "rarity": "Uncommon",
-    "multiplier": "x1.5 Value",
-    "effect": "Visual rarity boost",
-    "bestFor": "Collection",
-    "description": "Shiny fish have a special look and higher value.",
+    "rarity": "Attribute",
+    "multiplier": "x1.85 Value",
+    "effect": "Multiplies sell value by 1.85×",
+    "bestFor": "Stacking with any mutation",
+    "description": "Shiny is an attribute which multiplies a fish's C$ value by 1.85×. Visually, it changes the colorway of the fish.",
     "icon": "✨"
   },
   {
     "name": "Big",
-    "rarity": "Rare",
-    "multiplier": "x1.8 Size",
-    "effect": "Increases fish size",
+    "rarity": "Size",
+    "multiplier": ">x1 Size",
+    "effect": "Weight above the fish's base weight",
     "bestFor": "Weight-based rewards",
-    "description": "Bigger fish means higher rewards depending on weight.",
+    "description": "Big occurs when a fish's weight surpasses its base weight. Size attributes do not change sell value.",
     "icon": "🐋"
   },
   {
     "name": "Sparkling",
-    "rarity": "Mythic",
-    "multiplier": "x3 Value",
-    "effect": "Rare glowing effect",
-    "bestFor": "Rare hunting",
-    "description": "Extremely rare mutation with huge rewards.",
+    "rarity": "Attribute",
+    "multiplier": "x1.85 Value",
+    "effect": "Multiplies sell value by 1.85×",
+    "bestFor": "Stacking with any mutation",
+    "description": "Sparkling is an attribute which multiplies a fish's C$ value by 1.85×. Visually, it causes the fish to gain prominent sparkles which emit from the fish when held.",
     "icon": "💫"
+  },
+  {
+    "name": "Tiny",
+    "rarity": "Size",
+    "multiplier": "<x0.5 Size",
+    "effect": "Weight below 0.5× of the fish's minimum weight",
+    "bestFor": "Weight-based rewards",
+    "description": "Tiny occurs when a fish's weight falls below 0.5× of its minimum weight. Size attributes do not change sell value.",
+    "icon": "🤏"
+  },
+  {
+    "name": "Small",
+    "rarity": "Size",
+    "multiplier": "<x0.99 Size",
+    "effect": "Weight below 0.99× of the fish's minimum weight",
+    "bestFor": "Weight-based rewards",
+    "description": "Small occurs when a fish's weight falls below 0.99× of its minimum weight. Size attributes do not change sell value.",
+    "icon": "🐠"
+  },
+  {
+    "name": "Giant",
+    "rarity": "Size",
+    "multiplier": ">x1.99 Size",
+    "effect": "Weight above 1.99× of the fish's base weight",
+    "bestFor": "Weight-based rewards",
+    "description": "Giant occurs when a fish's weight surpasses 1.99× its base weight. Size attributes do not change sell value.",
+    "icon": "🦣"
+  },
+  {
+    "name": "Aether",
+    "rarity": "Mutation",
+    "multiplier": "x15 Value",
+    "effect": "Multiplies sell value by 15×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Aether is a Mutation which multiplies a Fish's sell value by 15×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Miraculous",
+    "rarity": "Event",
+    "multiplier": "x12.25 Value",
+    "effect": "Multiplies sell value by 12.25×",
+    "bestFor": "Event fishing",
+    "description": "Miraculous multiplies a fish's sell value by 12.25×. Visually, it causes the fish to become shades of pale yellow which change color, with parts that glow bright yellow.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Ascended",
+    "rarity": "Mutation",
+    "multiplier": "x12 Value",
+    "effect": "Multiplies sell value by 12×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Ascended is a Mutation which multiplies a Fish's sell value by 12×. Visually, it causes the fish to become faintly translucent and white.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Nevermoor",
+    "rarity": "Mutation",
+    "multiplier": "x12 Value",
+    "effect": "Multiplies sell value by 12×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Nevermoor multiplies a fish's sell value by 12×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Northstarry",
+    "rarity": "Event",
+    "multiplier": "x12 Value",
+    "effect": "Multiplies sell value by 12×",
+    "bestFor": "Event fishing",
+    "description": "Northstarry multiplies a fish's sell value by 12×. Visually, it causes the fish to become navy blue and glow white, with snowflake particles.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Darkheart",
+    "rarity": "Limited",
+    "multiplier": "x11.8 Value",
+    "effect": "Multiplies sell value by 11.8×",
+    "bestFor": "Limited-time events",
+    "description": "Darkheart is a Mutation which multiplies a Fish's sell value by 11.8×. Visually, it causes the fish to turn pure black, with a dark sword stabbing through its back.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Fury",
+    "rarity": "Limited",
+    "multiplier": "x11.7 Value",
+    "effect": "Multiplies sell value by 11.7×",
+    "bestFor": "Limited-time events",
+    "description": "Fury is a Mutation which multiplies a Fish's sell value by 11.7×. Visually, it causes the fish to glow neon orange and yellow, with pixelated particles of the same color.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Seamphonic",
+    "rarity": "Limited",
+    "multiplier": "x11.5 Value",
+    "effect": "Multiplies sell value by 11.5×",
+    "bestFor": "Limited-time events",
+    "description": "Seamphonic multiplies a fish's sell value by 11.5×. Visually, it causes the fish to glow bright pink and white, with a radiant aura, sparkling particles, and swirling patterns surrounding its body.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Oppressed",
+    "rarity": "Limited",
+    "multiplier": "x11.2 Value",
+    "effect": "Multiplies sell value by 11.2×",
+    "bestFor": "Limited-time events",
+    "description": "Oppressed multiplies a fish's sell value by 11.2×. Visually, it causes the fish to TBD.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Purgatorial",
+    "rarity": "Limited",
+    "multiplier": "x11.2 Value",
+    "effect": "Multiplies sell value by 11.2×",
+    "bestFor": "Limited-time events",
+    "description": "Purgatorial multiplies a fish's sell value by 11.2×. Visually, it causes the fish to turn a dark red rusty texture with black liquid and chains particles.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Hades' Curse",
+    "rarity": "Mutation",
+    "multiplier": "x11.1 Value",
+    "effect": "Multiplies sell value by 11.1×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Hades' Curse is a Mutation which multiplies a Fish's sell value by 11.1×. Visually, it causes the fish to be partially transparent with green, covered in black and various green burning particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Angelic",
+    "rarity": "Event",
+    "multiplier": "x11 Value",
+    "effect": "Multiplies sell value by 11×",
+    "bestFor": "Event fishing",
+    "description": "Angelic multiplies a fish's sell value by 11×. Visually, it causes the fish to TBA.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Golden Part",
+    "rarity": "Limited",
+    "multiplier": "x11 Value",
+    "effect": "Multiplies sell value by 11×",
+    "bestFor": "Limited-time events",
+    "description": "Golden Part is a Mutation which multiplies a Fish's sell value by 11×. Visually, it causes the fish to take on a golden base texture with golden sparkles.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Hadal",
+    "rarity": "Limited",
+    "multiplier": "x11 Value",
+    "effect": "Multiplies sell value by 11×",
+    "bestFor": "Limited-time events",
+    "description": "Hadal is a Mutation which multiplies a Fish's sell value by 11×. Visually, it causes the fish to become semi-transparent and blue with a pixelated swirl of the same hue emerging from the fish.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Ocean's Apex",
+    "rarity": "Mutation",
+    "multiplier": "x11 Value",
+    "effect": "Multiplies sell value by 11×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Ocean's Apex multiplies a fish's sell value by 11×. Visually, it causes the fish to TBD.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Rhythmic",
+    "rarity": "Limited",
+    "multiplier": "x11 Value",
+    "effect": "Multiplies sell value by 11×",
+    "bestFor": "Limited-time events",
+    "description": "Rhythmic is a Mutation which multiplies a Fish's sell value by 11×. Visually, it causes the fish to become shades of green with bright green vfx.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Energy",
+    "rarity": "Limited",
+    "multiplier": "x10.85 Value",
+    "effect": "Multiplies sell value by 10.85×",
+    "bestFor": "Limited-time events",
+    "description": "Energy is a Mutation which multiplies a Fish's sell value by 10.85×. Visually, it causes the fish to glow neon blue and green, with green pixelated particles.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Singularity",
+    "rarity": "Mutation",
+    "multiplier": "x10.618 Value",
+    "effect": "Multiplies sell value by 10.618×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Singularity is a Mutation which multiplies a Fish's sell value by 10.618×. Visually, it causes the fish to become a mixture of neon yellow and black with a vertically rotating glowing circle in the middle.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Omniscient",
+    "rarity": "Event",
+    "multiplier": "x10.6 Value",
+    "effect": "Multiplies sell value by 10.6×",
+    "bestFor": "Event fishing",
+    "description": "Omniscient multiplies a fish's sell value by 10.6×. Visually, it causes the fish to become transculent and dark cyan while emitting blue smoke with small bright blue shining particles around it.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Abaia's Spite",
+    "rarity": "Mutation",
+    "multiplier": "x10.5 Value",
+    "effect": "Multiplies sell value by 10.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Abaia's Spite multiplies a fish's sell value by 10.5×. Visually, it causes the fish to become green and dark green with flames around the fish.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Departed",
+    "rarity": "Limited",
+    "multiplier": "x10.5 Value",
+    "effect": "Multiplies sell value by 10.5×",
+    "bestFor": "Limited-time events",
+    "description": "Departed is a Mutation which multiplies a Fish's sell value by 10.5×. Visually, it causes the fish to become black with butterflies of the same color floating around.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Ocean's Ruin",
+    "rarity": "Mutation",
+    "multiplier": "x10.2 Value",
+    "effect": "Multiplies sell value by 10.2×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Ocean's Ruin is a Mutation which multiplies a Fish's sell value by 10.2×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Dry Ice",
+    "rarity": "Mutation",
+    "multiplier": "x10 Value",
+    "effect": "Multiplies sell value by 10×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Dry Ice multiplies a fish's sell value by 10×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Flora",
+    "rarity": "Limited",
+    "multiplier": "x10 Value",
+    "effect": "Multiplies sell value by 10×",
+    "bestFor": "Limited-time events",
+    "description": "Flora is a Mutation which multiplies a Fish's sell value by 10×.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Infernal",
+    "rarity": "Limited",
+    "multiplier": "x10 Value",
+    "effect": "Multiplies sell value by 10×",
+    "bestFor": "Limited-time events",
+    "description": "Infernal is a Mutation which multiplies a Fish's sell value by 10×. Visually, it covers the fish in rock with cracks pulsing bright orange and causes the fish to emit fire particles.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Myriapodic",
+    "rarity": "Mutation",
+    "multiplier": "x10 Value",
+    "effect": "Multiplies sell value by 10×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Myriapodic multiplies a fish's sell value by 10×. Visually, it causes the fish's parts to become neon red with colored basalt texture that pulses from bright red to dark red, emitting red to white stars and dots surrounded with dark red fog.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Northstar",
+    "rarity": "Event",
+    "multiplier": "x10 Value",
+    "effect": "Multiplies sell value by 10×",
+    "bestFor": "Event fishing",
+    "description": "Northstar multiplies a fish's sell value by 10×. Visually, it causes the fish to TBA.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Olympian",
+    "rarity": "Mutation",
+    "multiplier": "x10 Value",
+    "effect": "Multiplies sell value by 10×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Olympian is a Mutation which multiplies a Fish's sell value by 10×. Visually, it causes the fish to appear with dirty texture, brightly lit eyes, surrounded by collapsing black and white particles and radiating a bright reddish aura.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Photical",
+    "rarity": "Mutation",
+    "multiplier": "x10 Value",
+    "effect": "Multiplies sell value by 10×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Photical is a Mutation which multiplies a Fish's sell value by 10×. Visually, it causes the fish to glow pink.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Plagued",
+    "rarity": "Mutation",
+    "multiplier": "x10 Value",
+    "effect": "Multiplies sell value by 10×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Plagued is a Mutation which multiplies a Fish's sell value by 10×. Visually, it causes the fish to take on a dark texture.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Snowy",
+    "rarity": "Admin",
+    "multiplier": "x10 Value",
+    "effect": "Multiplies sell value by 10×",
+    "bestFor": "Admin events",
+    "description": "Snowy is a Mutation which multiplies a Fish's sell value by 10×. Visually, it causes the fish to take a snow texture.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Super-Tanned",
+    "rarity": "Event",
+    "multiplier": "x10 Value",
+    "effect": "Multiplies sell value by 10×",
+    "bestFor": "Event fishing",
+    "description": "Super-Tanned is a Mutation which multiplies a Fish's sell value by 10×. Visually, it causes the fish to become shades of dark red-brown.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Tryhard",
+    "rarity": "Mutation",
+    "multiplier": "x10 Value",
+    "effect": "Multiplies sell value by 10×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Tryhard is a Mutation which multiplies a Fish's sell value by 10×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Gravitas",
+    "rarity": "Mutation",
+    "multiplier": "x9.81 Value",
+    "effect": "Multiplies sell value by 9.81×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Gravitas is a Mutation which multiplies a Fish's sell value by 9.81×. Visually, the fish turns black and purple, with an orange fog, lightning and runic symbols.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Requies",
+    "rarity": "Mutation",
+    "multiplier": "x9.8 Value",
+    "effect": "Multiplies sell value by 9.8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Requies is a Mutation which multiplies a Fish's sell value by 9.8×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Wired",
+    "rarity": "Limited",
+    "multiplier": "x9.77 Value",
+    "effect": "Multiplies sell value by 9.77×",
+    "bestFor": "Limited-time events",
+    "description": "Wired multiplies a fish's sell value by 9.77×. Visually, it causes the fish to become dark, with glowing orange lightning-like cracks, fiery embers, and scattered green and orange particles surrounding it.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Astraeus",
+    "rarity": "Limited",
+    "multiplier": "x9.6 Value",
+    "effect": "Multiplies sell value by 9.6×",
+    "bestFor": "Limited-time events",
+    "description": "Astraeus is a Mutation which multiplies a Fish's sell value by 9.6×. Visually, the mutation colors the fish purple, adds purple and orange wisps and stars around the fish, and gives it offshoots similar to the Astraeus Serenade.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Fabulous",
+    "rarity": "Mutation",
+    "multiplier": "x9.6 Value",
+    "effect": "Multiplies sell value by 9.6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Fabulous is a Mutation which multiplies a Fish's sell value by 9.6×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Poseidon's Blessing",
+    "rarity": "Mutation",
+    "multiplier": "x9.55 Value",
+    "effect": "Multiplies sell value by 9.55×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Poseidon's Blessing is a Mutation which multiplies a Fish's sell value by 9.55×. Visually, it causes the fish to become blue and partially transparent with floating water particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Jack-o'",
+    "rarity": "Event",
+    "multiplier": "x9.5 Value",
+    "effect": "Multiplies sell value by 9.5×",
+    "bestFor": "Event fishing",
+    "description": "Jack-o' multiplies a fish's sell value by 9.5×. Visually, it causes the fish to become golden yellow with some parts being transculent while emitting fire.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Permafrost",
+    "rarity": "Event",
+    "multiplier": "x9.5 Value",
+    "effect": "Multiplies sell value by 9.5×",
+    "bestFor": "Event fishing",
+    "description": "Permafrost is a Mutation which multiplies a Fish's sell value by 9.5×. Visually, it causes the fish to appear icy blue with snowflake particles.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Sanctified",
+    "rarity": "Limited",
+    "multiplier": "x9.5 Value",
+    "effect": "Multiplies sell value by 9.5×",
+    "bestFor": "Limited-time events",
+    "description": "Sanctified is a Mutation which multiplies a Fish's sell value by 9.5×. Visually, it causes the fish to turn a rough gray-brown color, with parts glowing bright yellow.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Verdant",
+    "rarity": "Mutation",
+    "multiplier": "x9.5 Value",
+    "effect": "Multiplies sell value by 9.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Verdant is a Mutation which multiplies a Fish's sell value by 9.5×. Visually, it causes the fish to take on white texture with green particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Withered",
+    "rarity": "Mutation",
+    "multiplier": "x9.5 Value",
+    "effect": "Multiplies sell value by 9.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Withered is a Mutation which multiplies a Fish's sell value by 9.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Darkness",
+    "rarity": "Limited",
+    "multiplier": "x9.4 Value",
+    "effect": "Multiplies sell value by 9.4×",
+    "bestFor": "Limited-time events",
+    "description": "Darkness is a Mutation which multiplies a Fish's sell value by 9.4×.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Royal",
+    "rarity": "Mutation",
+    "multiplier": "x9.4 Value",
+    "effect": "Multiplies sell value by 9.4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Royal is a Mutation which multiplies a Fish's sell value by 9.4×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Reality-Torn",
+    "rarity": "Limited",
+    "multiplier": "x9.35 Value",
+    "effect": "Multiplies sell value by 9.35×",
+    "bestFor": "Limited-time events",
+    "description": "Reality-Torn multiplies a fish's sell value by 9.35×. Visually, it causes the fish to Huh.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Zeus's Storm",
+    "rarity": "Mutation",
+    "multiplier": "x9.3 Value",
+    "effect": "Multiplies sell value by 9.3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Zeus's Storm is a Mutation which multiplies a Fish's sell value by 9.3×. Visually, it causes the fish to become bright yellow with lightning particles appearing around it.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Nebula",
+    "rarity": "Limited",
+    "multiplier": "x9.2 Value",
+    "effect": "Multiplies sell value by 9.2×",
+    "bestFor": "Limited-time events",
+    "description": "Nebula is a Mutation which multiplies a Fish's sell value by 9.2×. Visually, it causes the fish to glow neon pink, with pixelated particles of the same color.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Embraced",
+    "rarity": "Event",
+    "multiplier": "x9.1 Value",
+    "effect": "Multiplies sell value by 9.1×",
+    "bestFor": "Event fishing",
+    "description": "Embraced is a Mutation which multiplies a Fish's sell value by 9.1×. Visually, it causes the fish to appear light pink and cream with no effects.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Contraband",
+    "rarity": "Limited",
+    "multiplier": "x9.088 Value",
+    "effect": "Multiplies sell value by 9.088×",
+    "bestFor": "Limited-time events",
+    "description": "Contraband is a Mutation which multiplies a Fish's sell value by 9.088×. Visually, it causes the fish to become red and emit red firework-like particles.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Dutchman's Curse",
+    "rarity": "Event",
+    "multiplier": "x9 Value",
+    "effect": "Multiplies sell value by 9×",
+    "bestFor": "Event fishing",
+    "description": "Dutchman's Curse multiplies a fish's sell value by 9×. Visually, it causes the fish to become neon-green while emitting small green particles with chain rotating around it.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Empyrean",
+    "rarity": "Mutation",
+    "multiplier": "x9 Value",
+    "effect": "Multiplies sell value by 9×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Empyrean multiplies a fish's sell value by 9×. Visually, it causes the fish to become a light blue color, with light blue VFX and runic symbols.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Frostbitten",
+    "rarity": "Event",
+    "multiplier": "x9 Value",
+    "effect": "Multiplies sell value by 9×",
+    "bestFor": "Event fishing",
+    "description": "Frostbitten is a Mutation which multiplies a Fish's sell value by 9×. Visually, it causes the fish to appear dark blue with sparkling particles.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Luminous",
+    "rarity": "Mutation",
+    "multiplier": "x9 Value",
+    "effect": "Multiplies sell value by 9×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Luminous is a Mutation which multiplies a Fish's sell value by 9×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Monstrous",
+    "rarity": "Mutation",
+    "multiplier": "x9 Value",
+    "effect": "Multiplies sell value by 9×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Monstrous is a Mutation which multiplies a Fish's sell value by 9×. Visually, it causes the fish to become reddish gray, being closer to gray.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Nocturnal",
+    "rarity": "Limited",
+    "multiplier": "x9 Value",
+    "effect": "Multiplies sell value by 9×",
+    "bestFor": "Limited-time events",
+    "description": "Nocturnal is a Mutation which multiplies a Fish's sell value by 9×. Visually, it causes the fish to take on a dark-grey rocky texture with a blue-green pattern identical to Diurnal. It also gains black lightning particles in the center of the fish.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Scalded",
+    "rarity": "Mutation",
+    "multiplier": "x9 Value",
+    "effect": "Multiplies sell value by 9×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Scalded is a Mutation which multiplies a Fish's sell value by 9×. Visually, it causes the fish to become gray and emit steam.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Split",
+    "rarity": "Limited",
+    "multiplier": "x9 Value",
+    "effect": "Multiplies sell value by 9×",
+    "bestFor": "Limited-time events",
+    "description": "Split multiplies a fish's sell value by 9×. Visually, it causes the fish to TBD.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Thalassic",
+    "rarity": "Limited",
+    "multiplier": "x9 Value",
+    "effect": "Multiplies sell value by 9×",
+    "bestFor": "Limited-time events",
+    "description": "Thalassic is a Mutation which multiplies a Fish's sell value by 9×. Visually, it causes the fish to become dark blue with blue pixelated effects of the same hue emerging from the fish.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Titanium",
+    "rarity": "Mutation",
+    "multiplier": "x9 Value",
+    "effect": "Multiplies sell value by 9×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Titanium is a Mutation which multiplies a Fish's sell value by 9×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Umbra",
+    "rarity": "Mutation",
+    "multiplier": "x9 Value",
+    "effect": "Multiplies sell value by 9×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Umbra is a Mutation which multiplies a Fish's sell value by 9×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Despotism",
+    "rarity": "Limited",
+    "multiplier": "x8.9 Value",
+    "effect": "Multiplies sell value by 8.9×",
+    "bestFor": "Limited-time events",
+    "description": "Despotism multiplies a fish's sell value by 8.9×. Visually, it causes the fish to TBD.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Nightmare",
+    "rarity": "Event",
+    "multiplier": "x8.8 Value",
+    "effect": "Multiplies sell value by 8.8×",
+    "bestFor": "Event fishing",
+    "description": "Nightmare is a Mutation which multiplies a Fish's sell value by 8.8×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Stitched",
+    "rarity": "Limited",
+    "multiplier": "x8.8 Value",
+    "effect": "Multiplies sell value by 8.8×",
+    "bestFor": "Limited-time events",
+    "description": "Stitched multiplies a fish's sell value by 8.8×. Visually, it causes the fish to become white with stitches particles appearing around it.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Synth",
+    "rarity": "Mutation",
+    "multiplier": "x8.8 Value",
+    "effect": "Multiplies sell value by 8.8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Synth is a Mutation which multiplies a Fish's sell value by 8.8×. Visually, it causes the fish to glow a mix of blue and pink while emitting blue and pink particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Mossy",
+    "rarity": "Mutation",
+    "multiplier": "x8.7 Value",
+    "effect": "Multiplies sell value by 8.7×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Mossy is a Mutation which multiplies a Fish's sell value by 8.7×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Puritas",
+    "rarity": "Mutation",
+    "multiplier": "x8.7 Value",
+    "effect": "Multiplies sell value by 8.7×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Puritas is a Mutation which multiplies a Fish's sell value by 8.7×. Visually, it causes the fish's parts to become two very light shades of desaturated blue with a slight alternating brightness effect. If the fish has dedicated eye parts, they will glow alternating between a light and very light desaturated blue. A large ring particle is present in the middle of the fish with flower and butterfly particles present around the fish.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Igneous",
+    "rarity": "Mutation",
+    "multiplier": "x8.65 Value",
+    "effect": "Multiplies sell value by 8.65×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Igneous is a Mutation which multiplies a Fish's sell value by 8.65×. Visually, it causes the fish to become orange with some translucent parts.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Breezed",
+    "rarity": "Mutation",
+    "multiplier": "x8.6 Value",
+    "effect": "Multiplies sell value by 8.6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Breezed is a Mutation which multiplies a Fish's sell value by 8.6×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Ignited",
+    "rarity": "Mutation",
+    "multiplier": "x8.6 Value",
+    "effect": "Multiplies sell value by 8.6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Ignited is a Mutation which multiplies a Fish's sell value by 8.6×. Visually, it causes the fish to get a bright red and orange color with minor fire particles around it.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Stormy",
+    "rarity": "Mutation",
+    "multiplier": "x8.6 Value",
+    "effect": "Multiplies sell value by 8.6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Stormy is a Mutation which multiplies a Fish's sell value by 8.6×. Visually, it causes the fish to be light and dark blue.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Terra",
+    "rarity": "Mutation",
+    "multiplier": "x8.6 Value",
+    "effect": "Multiplies sell value by 8.6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Terra is a Mutation which multiplies a Fish's sell value by 8.6×. Visually, it causes the fish to have an earthy brown color.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Cosmos",
+    "rarity": "Limited",
+    "multiplier": "x8.55 Value",
+    "effect": "Multiplies sell value by 8.55×",
+    "bestFor": "Limited-time events",
+    "description": "Cosmos is a Mutation which multiplies a Fish's sell value by 8.55×. Visually, it causes the fish to glow neon blue, with pixelated particles of the same color.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Blessed",
+    "rarity": "Mutation",
+    "multiplier": "x8.5 Value",
+    "effect": "Multiplies sell value by 8.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Blessed is a Mutation which multiplies a Fish's sell value by 8.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Distraught",
+    "rarity": "Mutation",
+    "multiplier": "x8.5 Value",
+    "effect": "Multiplies sell value by 8.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Distraught is a Mutation which multiplies a Fish's sell value by 8.5×. Visually, it causes the fish to become black and some parts to appear translucent.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Evil",
+    "rarity": "Mutation",
+    "multiplier": "x8.5 Value",
+    "effect": "Multiplies sell value by 8.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Evil is a Mutation which multiplies a Fish's sell value by 8.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Jack's Curse",
+    "rarity": "Event",
+    "multiplier": "x8.5 Value",
+    "effect": "Multiplies sell value by 8.5×",
+    "bestFor": "Event fishing",
+    "description": "Jack's Curse is a Mutation which multiplies a Fish's sell value by 8.5×. Visually, it causes the fish to become partially transparent orange with black parts and orange and black effects.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Noctic",
+    "rarity": "Exclusive",
+    "multiplier": "x8.5 Value",
+    "effect": "Multiplies sell value by 8.5×",
+    "bestFor": "Exclusive sources",
+    "description": "Noctic is a Mutation which multiplies a Fish's sell value by 8.5×. Visually, it causes the fish to become black and white, with black and white lightning particles.",
+    "icon": "🔒"
+  },
+  {
+    "name": "Oblivion",
+    "rarity": "Event",
+    "multiplier": "x8.5 Value",
+    "effect": "Multiplies sell value by 8.5×",
+    "bestFor": "Event fishing",
+    "description": "Oblivion is a Mutation which multiplies a Fish's sell value by 8.5×. Visually, it causes the fish to become crimson, taking on a rusty texture.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Santa",
+    "rarity": "Event",
+    "multiplier": "x8.5 Value",
+    "effect": "Multiplies sell value by 8.5×",
+    "bestFor": "Event fishing",
+    "description": "Santa is a Mutation which multiplies a Fish's sell value by 8.5×. Visually, it causes the fish to appear white and red with a Santa hat and beard on its head.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Serene",
+    "rarity": "Mutation",
+    "multiplier": "x8.5 Value",
+    "effect": "Multiplies sell value by 8.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Serene is a Mutation which multiplies a Fish's sell value by 8.5×. Visually, the mutation colors the fish a dark blue, adds blue wisps and stars around the fish, and gives it offshoots similar to the Polaris Serenade.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Soultorn",
+    "rarity": "Limited",
+    "multiplier": "x8.5 Value",
+    "effect": "Multiplies sell value by 8.5×",
+    "bestFor": "Limited-time events",
+    "description": "Soultorn is a Mutation which multiplies a Fish's sell value by 8.5×. Visually, it causes the fish to become pale green with black particles.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Sovereign",
+    "rarity": "Mutation",
+    "multiplier": "x8.5 Value",
+    "effect": "Multiplies sell value by 8.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Sovereign is a Mutation which multiplies a Fish's sell value by 8.5×. Visually, it causes the fish to become purple and translucent, while having wispy particles around the fish.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Tidal Surge",
+    "rarity": "Mutation",
+    "multiplier": "x8.5 Value",
+    "effect": "Multiplies sell value by 8.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Tidal Surge is a Mutation which multiplies a Fish's sell value by 8.5×. Visually, it causes the fish to become dark blue with floating water particles and water bubble in the middle.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Floral",
+    "rarity": "Mutation",
+    "multiplier": "x8.4 Value",
+    "effect": "Multiplies sell value by 8.4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Floral is a Mutation which multiplies a Fish's sell value by 8.4×. Visually, it causes the fish to take on a green foliage texture with light pink, blue, green, red, yellow parts.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Obsidian",
+    "rarity": "Mutation",
+    "multiplier": "x8.3 Value",
+    "effect": "Multiplies sell value by 8.3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Obsidian is a Mutation which multiplies a Fish's sell value by 8.3×. Visually, it causes the fish to take obsidian texture.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Melody",
+    "rarity": "Mutation",
+    "multiplier": "x8.18 Value",
+    "effect": "Multiplies sell value by 8.18×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Melody is a Mutation which multiplies a Fish's sell value by 8.18×. Visually, it causes the fish to glow orange while emitting blue and pink particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Popsicle",
+    "rarity": "Event",
+    "multiplier": "x8.16 Value",
+    "effect": "Multiplies sell value by 8.16×",
+    "bestFor": "Event fishing",
+    "description": "Popsicle is a Mutation which multiplies a Fish's sell value by 8.16×. It causes the fish to become randomly coloured in combinations of red, white, and blue.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Bouka",
+    "rarity": "Limited",
+    "multiplier": "x8.01 Value",
+    "effect": "Multiplies sell value by 8.01×",
+    "bestFor": "Limited-time events",
+    "description": "Bouka is a Mutation which multiplies a Fish's sell value by 8.01×.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Idol",
+    "rarity": "Limited",
+    "multiplier": "x8.01 Value",
+    "effect": "Multiplies sell value by 8.01×",
+    "bestFor": "Limited-time events",
+    "description": "Idol is a Mutation which multiplies a Fish's sell value by 8.01×.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Supersonic",
+    "rarity": "Limited",
+    "multiplier": "x8.01 Value",
+    "effect": "Multiplies sell value by 8.01×",
+    "bestFor": "Limited-time events",
+    "description": "Supersonic is a Mutation which multiplies a Fish's sell value by 8.01×.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Alien",
+    "rarity": "Mutation",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Alien is a Mutation which multiplies a Fish's sell value by 8×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Atomic",
+    "rarity": "Mutation",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Atomic is a Mutation which multiplies a Fish's sell value by 8×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Birthday",
+    "rarity": "Event",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Event fishing",
+    "description": "Birthday is a Mutation which multiplies a Fish's sell value by 8×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Birthday Candle",
+    "rarity": "Event",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Event fishing",
+    "description": "Birthday Candle multiplies a fish's sell value by 8×. Visually, it causes the fish to appear pink and beige, with a lit blue candle on the front part of the fish, with confetti particles coming from the center of the fish.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Blue Ice",
+    "rarity": "Mutation",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Blue Ice multiplies a fish's sell value by 8×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Chlorowoken",
+    "rarity": "Admin",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Admin events",
+    "description": "Chlorowoken is a Mutation which multiplies a Fish's sell value by 8×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Counterfeit",
+    "rarity": "Limited",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Limited-time events",
+    "description": "Counterfeit is a Mutation which multiplies a Fish's sell value by 8×. Visually, it causes the fish to turn dark gray with black spots, and various dark VFX.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Crimsonwrath",
+    "rarity": "Limited",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Limited-time events",
+    "description": "Crimsonwrath is a Mutation which multiplies a Fish's sell value by 8×. Visually, it causes the fish to take on red and black colors with red flame particles.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Doomsekkar",
+    "rarity": "Event",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Event fishing",
+    "description": "Doomsekkar is a Mutation which multiplies a Fish's sell value by 8×. Visually, it causes the fish to take on a mix of purple, dark purple, and green coloring with neon green eyes.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Fragmented",
+    "rarity": "Admin",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Admin events",
+    "description": "Fragmented is a Mutation which multiplies a Fish's sell value by 8×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Frostnova",
+    "rarity": "Event",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Event fishing",
+    "description": "Frostnova is a Mutation which multiplies a Fish's sell value by 8×. Visually, it causes the fish to appear light and dark blue.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Galaxy",
+    "rarity": "Mutation",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Galaxy is a Mutation which multiplies a Fish's sell value by 8×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Glacial",
+    "rarity": "Mutation",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Glacial is a Mutation which multiplies a Fish's sell value by 8×. Visually, it causes the fish become partially snow textured body with blue and semi white colored and emits snowflakes particle effect.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Gleebous",
+    "rarity": "Mutation",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Gleebous is a Mutation which multiplies a Fish's sell value by 8×. Visually, it causes the fish to appear neon green with green particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Glowy",
+    "rarity": "Mutation",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Glowy is a Mutation which multiplies a Fish's sell value by 8×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Heartburst",
+    "rarity": "Event",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Event fishing",
+    "description": "Heartburst is a Mutation which multiplies a Fish's sell value by 8×. Visually, it causes the fish to appear bright neon pink with heart effects.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Jingle Bell",
+    "rarity": "Event",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Event fishing",
+    "description": "Jingle Bell is a Mutation which multiplies a Fish's sell value by 8×. Visually, it causes the fish to become yellow like a christmas bell.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Lovely",
+    "rarity": "Event",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Event fishing",
+    "description": "Lovely is a Mutation which multiplies a Fish's sell value by 8×. Visually, it causes the fish to appear very light pink and purple with pink heart effects.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Madness",
+    "rarity": "Admin",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Admin events",
+    "description": "Madness is a Mutation which multiplies a Fish's sell value by 8×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Mastered",
+    "rarity": "Mutation",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Mastered is a Mutation which multiplies a Fish's sell value by 8×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Mayhem",
+    "rarity": "Admin",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Admin events",
+    "description": "Mayhem is a Mutation which multiplies a Fish's sell value by 8×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Otherworldly",
+    "rarity": "Limited",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Limited-time events",
+    "description": "Otherworldly multiplies a fish's sell value by 8×. Visually, it causes the fish to turn black with a forcefield texture and emit black fog particles with white sparkles.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Paradise",
+    "rarity": "Event",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Event fishing",
+    "description": "Paradise is a Mutation which multiplies a Fish's sell value by 8×. Visually, it causes the fish to become a rough pink with blue and yellow accents, with butterfly and sparkling vfx.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Petrified",
+    "rarity": "Mutation",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Petrified multiplies a fish's sell value by 8×. Visually, it causes the fish to take on a rock-like texture, with glowing yellow eyes.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Prism",
+    "rarity": "Mutation",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Prism is a Mutation which multiplies a Fish's sell value by 8×. Visually, it causes the fish to become orange, green, blue, pink, and light neon blue.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Radiant",
+    "rarity": "Mutation",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Radiant is a Mutation which multiplies a Fish's sell value by 8×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Sour",
+    "rarity": "Event",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Event fishing",
+    "description": "Sour is a Mutation which multiplies a Fish's sell value by 8×. Visually, it causes the fish to become yellow and green with splash-like VFX.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Spectral",
+    "rarity": "Admin",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Admin events",
+    "description": "Spectral is a Mutation which multiplies a Fish's sell value by 8×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Spicy",
+    "rarity": "Mutation",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Spicy is a Mutation which multiplies a Fish's sell value by 8×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Vitalic",
+    "rarity": "Mutation",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Vitalic is a Mutation which multiplies a Fish's sell value by 8×. Visually, it causes the fish to take on a green foliage texture.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Wonderstruck",
+    "rarity": "Event",
+    "multiplier": "x8 Value",
+    "effect": "Multiplies sell value by 8×",
+    "bestFor": "Event fishing",
+    "description": "Wonderstruck multiplies a fish's sell value by 8×. Visually, it causes the fish to become shades of pale red and green which change color.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Candied",
+    "rarity": "Event",
+    "multiplier": "x7.8 Value",
+    "effect": "Multiplies sell value by 7.8×",
+    "bestFor": "Event fishing",
+    "description": "Candied multiplies a fish's sell value by 7.8×. Visually, it causes the fish to become shades of red with candy effects.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Tentacle Surge",
+    "rarity": "Mutation",
+    "multiplier": "x7.8 Value",
+    "effect": "Multiplies sell value by 7.8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Tentacle Surge is a Mutation which multiplies a Fish's sell value by 7.8×. Visually, it causes the fish to gradually glow dark purple and has spots applied to it.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Jackpot",
+    "rarity": "Mutation",
+    "multiplier": "x7.77 Value",
+    "effect": "Multiplies sell value by 7.77×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Jackpot is a Mutation which multiplies a Fish's sell value by 7.77×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Wicked",
+    "rarity": "Event",
+    "multiplier": "x7.7 Value",
+    "effect": "Multiplies sell value by 7.7×",
+    "bestFor": "Event fishing",
+    "description": "Wicked is a Mutation which multiplies a Fish's sell value by 7.7×. Visually, it causes the fish to become partially transparent yellow with black parts and yellow effects.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Forest Spirit",
+    "rarity": "Mutation",
+    "multiplier": "x7.5 Value",
+    "effect": "Multiplies sell value by 7.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Forest Spirit is a Mutation which multiplies a Fish's sell value by 7.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Gusty",
+    "rarity": "Mutation",
+    "multiplier": "x7.5 Value",
+    "effect": "Multiplies sell value by 7.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Gusty is a Mutation which multiplies a Fish's sell value by 7.5×. Visually, it causes the fish to look white and light gray, with cloudy effects around it.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Mourned",
+    "rarity": "Mutation",
+    "multiplier": "x7.5 Value",
+    "effect": "Multiplies sell value by 7.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Mourned is a Mutation which multiplies a Fish's sell value by 7.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Soultouched",
+    "rarity": "Mutation",
+    "multiplier": "x7.5 Value",
+    "effect": "Multiplies sell value by 7.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Soultouched is a Mutation which multiplies a Fish's sell value by 7.5×. Visually, it causes the fish to become partially transparent with teal, covered in light mist.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Liberty",
+    "rarity": "Event",
+    "multiplier": "x7.42026 Value",
+    "effect": "Multiplies sell value by 7.42026×",
+    "bestFor": "Event fishing",
+    "description": "Liberty is a Mutation which multiplies a Fish's sell value by 7.42026×. Visually, it causes the fish to be red, white, and blue, with star effects all around the fish.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Feeding Frenzy",
+    "rarity": "Mutation",
+    "multiplier": "x7.4 Value",
+    "effect": "Multiplies sell value by 7.4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Feeding Frenzy is a Mutation which multiplies a Fish's sell value by 7.4×. Visually, it causes the fish to glow bright red, with various red slashes and gnawing teeth.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Necrotic",
+    "rarity": "Event",
+    "multiplier": "x7.4 Value",
+    "effect": "Multiplies sell value by 7.4×",
+    "bestFor": "Event fishing",
+    "description": "Necrotic is a Mutation which multiplies a Fish's sell value by 7.4×. Visually, it causes the fish to become partially transparent red with brown parts and red effects.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Patriotic",
+    "rarity": "Event",
+    "multiplier": "x7.4 Value",
+    "effect": "Multiplies sell value by 7.4×",
+    "bestFor": "Event fishing",
+    "description": "Patriotic is a Mutation which multiplies a Fish's sell value by 7.4×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Acidic",
+    "rarity": "Limited",
+    "multiplier": "x7.3 Value",
+    "effect": "Multiplies sell value by 7.3×",
+    "bestFor": "Limited-time events",
+    "description": "Acidic is a Mutation which multiplies a Fish's sell value by 7.3×. Visually, it causes the fish to turn green, blue and purple, with various different particles of similar colors.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Light",
+    "rarity": "Limited",
+    "multiplier": "x7.2 Value",
+    "effect": "Multiplies sell value by 7.2×",
+    "bestFor": "Limited-time events",
+    "description": "Light is a Mutation which multiplies a Fish's sell value by 7.2×. Visually, it causes the fish to turn white and gray with beams of light emerging from the fish.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Magical",
+    "rarity": "Mutation",
+    "multiplier": "x7.2 Value",
+    "effect": "Multiplies sell value by 7.2×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Magical is a Mutation which multiplies a Fish's sell value by 7.2×. Visually, it causes the fish to gradually glow purple, emitting lightning particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Crystalline",
+    "rarity": "Mutation",
+    "multiplier": "x7.1 Value",
+    "effect": "Multiplies sell value by 7.1×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Crystalline is a Mutation which multiplies a Fish's sell value by 7.1×. Visually, it causes the fish to appear purple and green, as well as partially transparent, surrounded by rainbow particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Bathyal",
+    "rarity": "Limited",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Limited-time events",
+    "description": "Bathyal is a Mutation which multiplies a Fish's sell value by 7×. Visually, it causes the fish to become neon blue with pixelated effects and swirls emerging from the fish.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Bellona's Fury",
+    "rarity": "Mutation",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Bellona's Fury is a Mutation which multiplies a Fish's sell value by 7×. Visually, it causes the fish to become dark orange with floating fire particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Bliss",
+    "rarity": "Limited",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Limited-time events",
+    "description": "Bliss is a Mutation which multiplies a Fish's sell value by 7×. Visually, it causes the fish to take on a purple, light blue and green foliage textures.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Cragged",
+    "rarity": "Mutation",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Cragged is a Mutation which multiplies a Fish's sell value by 7×. Visually, it causes the fish to appear rocky, black and covered in faint falling particles and lightning.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Diurnal",
+    "rarity": "Limited",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Limited-time events",
+    "description": "Diurnal is a Mutation which multiplies a Fish's sell value by 7×. Visually, it causes the fish to take on a dark-grey rocky texture with a blue-green pattern identical to Nocturnal. Unlike Nocturnal however, it does not gain the lightning effect in the middle of the fish.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Eldritch",
+    "rarity": "Event",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Event fishing",
+    "description": "Eldritch is a Mutation which multiplies a Fish's sell value by 7×. Visually, it causes the fish to become transculent and purple while emitting dark purple particles.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Fluttering",
+    "rarity": "Limited",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Limited-time events",
+    "description": "Fluttering is a Mutation which multiplies a Fish's sell value by 7×. Visually, it causes the fish to become white with butterflies of the same color floating around.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Holiday",
+    "rarity": "Event",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Event fishing",
+    "description": "Holiday multiplies a fish's sell value by 7×. Visually, it causes the fish to become green and red with a knitted texture.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Lustrous",
+    "rarity": "Admin",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Admin events",
+    "description": "Lustrous is a Mutation which multiplies a Fish's sell value by 7×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Mango",
+    "rarity": "Admin",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Admin events",
+    "description": "Mango is a Mutation which multiplies a Fish's sell value by 7×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Refracted",
+    "rarity": "Mutation",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Refracted is a Mutation which multiplies a Fish's sell value by 7×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Sacratus",
+    "rarity": "Mutation",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Sacratus is a Mutation which multiplies a Fish's sell value by 7×. Visually, it causes the fish's parts to become either a desaturated blue or a lighter desaturated blue with a slight alternating brightness effect. If the fish has dedicated eye parts, they will glow alternating between a dark and light desaturated blue. A large star particle is present in the middle of the fish with other particles present around the fish.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Shrouded",
+    "rarity": "Mutation",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Shrouded is a Mutation which multiplies a Fish's sell value by 7×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Starshell",
+    "rarity": "Event",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Event fishing",
+    "description": "Starshell is a Mutation which multiplies a Fish's sell value by 7×. Visually, it causes the fish to turn sandy, with blue, yellow, green and red pastel highlights.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Suppression",
+    "rarity": "Limited",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Limited-time events",
+    "description": "Suppression multiplies a fish's sell value by 7×. Visually, it causes the fish to TBD.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Sweet",
+    "rarity": "Event",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Event fishing",
+    "description": "Sweet is a Mutation which multiplies a Fish's sell value by 7×. Visually, it causes the fish to appear a mix of bright and light pink with no effects.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Tidal",
+    "rarity": "Mutation",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Tidal is a Mutation which multiplies a Fish's sell value by 7×. Visually, it causes the fish to become cyan and glow.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Tropical",
+    "rarity": "Event",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Event fishing",
+    "description": "Tropical is a Mutation which multiplies a Fish's sell value by 7×. Visually, it causes the fish to become sandy with leafy part, and golden-yellow vfx.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Unstable",
+    "rarity": "Limited",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Limited-time events",
+    "description": "Unstable multiplies a fish's sell value by 7×. Visually, it causes the fish to Huh.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Veilfallen",
+    "rarity": "Limited",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Limited-time events",
+    "description": "Veilfallen is a Mutation which multiplies a Fish's sell value by 7×. Visually, it causes the fish to turn a rough purple-gray color.",
+    "icon": "⏳"
+  },
+  {
+    "name": "xperimental",
+    "rarity": "Limited",
+    "multiplier": "x7 Value",
+    "effect": "Multiplies sell value by 7×",
+    "bestFor": "Limited-time events",
+    "description": "xperimental multiplies a fish's sell value by 7×. Visually, it causes the fish to become light gray and white with a sand-like texture, while making it partly translucent.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Sunlit",
+    "rarity": "Mutation",
+    "multiplier": "x6.8 Value",
+    "effect": "Multiplies sell value by 6.8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Sunlit is a Mutation which multiplies a Fish's sell value by 6.8×. Visually, it causes the fish to become bright yellow and partially transparent with floating fire particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Fruit-Crowned",
+    "rarity": "Limited",
+    "multiplier": "x6.7 Value",
+    "effect": "Multiplies sell value by 6.7×",
+    "bestFor": "Limited-time events",
+    "description": "Fruit-Crowned multiplies a fish's sell value by 6.7×. Visually, it causes the fish to wear a small pineapple crown on its head.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Siren's Spite",
+    "rarity": "Mutation",
+    "multiplier": "x6.66 Value",
+    "effect": "Multiplies sell value by 6.66×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Siren's Spite is a Mutation which multiplies a Fish's sell value by 6.66×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Tormented",
+    "rarity": "Event",
+    "multiplier": "x6.66 Value",
+    "effect": "Multiplies sell value by 6.66×",
+    "bestFor": "Event fishing",
+    "description": "Tormented is a Mutation which multiplies a Fish's sell value by 6.66×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Aurora",
+    "rarity": "Mutation",
+    "multiplier": "x6.5 Value",
+    "effect": "Multiplies sell value by 6.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Aurora is a Mutation which multiplies a Fish's sell value by 6.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Banana",
+    "rarity": "Event",
+    "multiplier": "x6.5 Value",
+    "effect": "Multiplies sell value by 6.5×",
+    "bestFor": "Event fishing",
+    "description": "Banana is a Mutation which multiplies a Fish's sell value by 6.5×. Visually, it causes the fish to become pale yellow with banana slices around the fish.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Blueberry",
+    "rarity": "Event",
+    "multiplier": "x6.5 Value",
+    "effect": "Multiplies sell value by 6.5×",
+    "bestFor": "Event fishing",
+    "description": "Blueberry is a Mutation which multiplies a Fish's sell value by 6.5×. Visually, it causes the fish to become blue and purple with a rough texture and blueberry vfx.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Cursed Touch",
+    "rarity": "Mutation",
+    "multiplier": "x6.5 Value",
+    "effect": "Multiplies sell value by 6.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Cursed Touch is a Mutation which multiplies a Fish's sell value by 6.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Flowed",
+    "rarity": "Limited",
+    "multiplier": "x6.5 Value",
+    "effect": "Multiplies sell value by 6.5×",
+    "bestFor": "Limited-time events",
+    "description": "Flowed is a Mutation which multiplies a Fish's sell value by 6.5×. Visually, it causes the fish to become glossy black and emit green and black particles.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Lavender",
+    "rarity": "Event",
+    "multiplier": "x6.5 Value",
+    "effect": "Multiplies sell value by 6.5×",
+    "bestFor": "Event fishing",
+    "description": "Lavender multiplies a fish's sell value by 6.5×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Lemon",
+    "rarity": "Event",
+    "multiplier": "x6.5 Value",
+    "effect": "Multiplies sell value by 6.5×",
+    "bestFor": "Event fishing",
+    "description": "Lemon is a Mutation which multiplies a Fish's sell value by 6.5×. Visually, it causes the fish to become yellow with white accents.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Lime",
+    "rarity": "Event",
+    "multiplier": "x6.5 Value",
+    "effect": "Multiplies sell value by 6.5×",
+    "bestFor": "Event fishing",
+    "description": "Lime is a Mutation which multiplies a Fish's sell value by 6.5×. Visually, it causes the fish to become green and yellow with limes around the fish.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Luminescent",
+    "rarity": "Mutation",
+    "multiplier": "x6.5 Value",
+    "effect": "Multiplies sell value by 6.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Luminescent is a Mutation which multiplies a Fish's sell value by 6.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Prismatic",
+    "rarity": "Limited",
+    "multiplier": "x6.5 Value",
+    "effect": "Multiplies sell value by 6.5×",
+    "bestFor": "Limited-time events",
+    "description": "Prismatic is a Mutation which multiplies a Fish's sell value by 6.5×. Visually, it causes the fish to become prismatic.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Prismize",
+    "rarity": "Mutation",
+    "multiplier": "x6.5 Value",
+    "effect": "Multiplies sell value by 6.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Prismize multiplies a fish's sell value by 6.5×. Visually, it causes the fish to become partially transparent and has a different color pattern each time the fish is being held out.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Refined",
+    "rarity": "Mutation",
+    "multiplier": "x6.5 Value",
+    "effect": "Multiplies sell value by 6.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Refined is a Mutation which multiplies a Fish's sell value by 6.5×. Visually, it causes the fish to become dark violet.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Relic",
+    "rarity": "Mutation",
+    "multiplier": "x6.5 Value",
+    "effect": "Multiplies sell value by 6.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Relic is a Mutation which multiplies a Fish's sell value by 6.5×. Visually, it causes the fish to appear brown and dirty.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Strawberry",
+    "rarity": "Event",
+    "multiplier": "x6.5 Value",
+    "effect": "Multiplies sell value by 6.5×",
+    "bestFor": "Event fishing",
+    "description": "Strawberry is a Mutation which multiplies a Fish's sell value by 6.5×. Visually, it causes the fish to become shades of purple and pink with strawberries around the fish.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Tainted",
+    "rarity": "Mutation",
+    "multiplier": "x6.5 Value",
+    "effect": "Multiplies sell value by 6.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Tainted is a Mutation which multiplies a Fish's sell value by 6.5×. Visually, it causes the fish to take on a purple foliage texture.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Venomous",
+    "rarity": "Admin",
+    "multiplier": "x6.5 Value",
+    "effect": "Multiplies sell value by 6.5×",
+    "bestFor": "Admin events",
+    "description": "Venomous is a Mutation which multiplies a Fish's sell value by 6.5×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Oscar",
+    "rarity": "Mutation",
+    "multiplier": "x6.4 Value",
+    "effect": "Multiplies sell value by 6.4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Oscar is a Mutation which multiplies a Fish's sell value by 6.4×. Visually, it causes the fish to glow bright yellow with red accents and yellow glowing eyes.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Subspace",
+    "rarity": "Mutation",
+    "multiplier": "x6.4 Value",
+    "effect": "Multiplies sell value by 6.4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Subspace is a Mutation which multiplies a Fish's sell value by 6.4×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Sunken",
+    "rarity": "Mutation",
+    "multiplier": "x6.3 Value",
+    "effect": "Multiplies sell value by 6.3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Sunken is a Mutation which multiplies a Fish's sell value by 6.3×. Visually, it causes the fish to emit a strong green aura.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Chaotic",
+    "rarity": "Mutation",
+    "multiplier": "x6.2 Value",
+    "effect": "Multiplies sell value by 6.2×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Chaotic is a Mutation which multiplies a Fish's sell value by 6.2×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Summer",
+    "rarity": "Event",
+    "multiplier": "x6.2 Value",
+    "effect": "Multiplies sell value by 6.2×",
+    "bestFor": "Event fishing",
+    "description": "Summer is a Mutation which multiplies a Fish's sell value by 6.2×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Lucky Gold",
+    "rarity": "Event",
+    "multiplier": "x6.14 Value",
+    "effect": "Multiplies sell value by 6.14×",
+    "bestFor": "Event fishing",
+    "description": "Lucky Gold is a Mutation which multiplies a Fish's sell value by 6.14×. Visually, it causes the fish to become golden with light green parts.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Beached",
+    "rarity": "Event",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Event fishing",
+    "description": "Beached is a Mutation which multiplies a Fish's sell value by 6×. Visually, it causes the fish to take on a golden sandy texture, with bright yellow, red and blue highlights and a small parasol at the front.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Bioluminescent",
+    "rarity": "Mutation",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Bioluminescent is a Mutation which multiplies a Fish's sell value by 6×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Black Ice",
+    "rarity": "Mutation",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Black Ice multiplies a fish's sell value by 6×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Bloom",
+    "rarity": "Mutation",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Bloom is a Mutation which multiplies a Fish's sell value by 6×. Visually, it causes the fish to appear pink and white, with the sections changing everytime the fish is held in the players hand.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Boglin",
+    "rarity": "Event",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Event fishing",
+    "description": "Boglin multiplies a fish's sell value by 6×. Visually, it causes the fish to become deep dark purple with woody texture.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Chilled",
+    "rarity": "Mutation",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Chilled is a Mutation which multiplies a Fish's sell value by 6×. Visually, it causes the fish to become ice textured and emit cold-cloudy particle effects. Additionally, the eye of the fish glows white.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Demonic",
+    "rarity": "Event",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Event fishing",
+    "description": "Demonic multiplies a fish's sell value by 6×. Visually, it causes the fish to TBD.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Doomed",
+    "rarity": "Event",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Event fishing",
+    "description": "Doomed is a Mutation which multiplies a Fish's sell value by 6×. Visually, it causes the fish to become transculent and crimson while emitting red particles.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Dune",
+    "rarity": "Mutation",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Dune is a Mutation which multiplies a Fish's sell value by 6×. Visually, it causes the fish to take on the appearance of wet sand.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Eerie",
+    "rarity": "Event",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Event fishing",
+    "description": "Eerie is a Mutation which multiplies a Fish's sell value by 6×. Visually, it causes the fish to become transparent green with green effects.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Fallen",
+    "rarity": "Mutation",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Fallen is a Mutation which multiplies a Fish's sell value by 6×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Fortune",
+    "rarity": "Admin",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Admin events",
+    "description": "Fortune is a Mutation which multiplies a Fish's sell value by 6×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Frightful",
+    "rarity": "Event",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Event fishing",
+    "description": "Frightful is a Mutation which multiplies a Fish's sell value by 6×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Frostbite",
+    "rarity": "Mutation",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Frostbite is a Mutation which multiplies a Fish's sell value by 6×. Visually, it causes the fish to appear light blue with snowflake particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Gravy",
+    "rarity": "Event",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Event fishing",
+    "description": "Gravy is a Mutation which multiplies a Fish's sell value by 6×. Visually, it causes the fish to become brown with splashes of sauce particles appearing around it.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Grim",
+    "rarity": "Event",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Event fishing",
+    "description": "Grim is a Mutation which multiplies a Fish's sell value by 6×. Visually, it causes the fish to become translucent with smoke particles and ghosts surrounding it.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Guiltbound",
+    "rarity": "Limited",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Limited-time events",
+    "description": "Guiltbound multiplies a fish's sell value by 6×. Visually, it causes the fish to turn a translucent white with white smoke, sparkles and butterflies.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Haunted",
+    "rarity": "Admin",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Admin events",
+    "description": "Haunted is a Mutation which multiplies a Fish's sell value by 6×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Heavenly",
+    "rarity": "Mutation",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Heavenly is a Mutation which multiplies a Fish's sell value by 6×. Visually, it causes the fish to glow yellow with white accents. There is a bright particle emanating from the middle of the fish which resembles a cross.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Holly",
+    "rarity": "Event",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Event fishing",
+    "description": "Holly multiplies a fish's sell value by 6×. Visually, it causes the fish to TBD.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Nova",
+    "rarity": "Mutation",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Nova is a Mutation which multiplies a Fish's sell value by 6×. It causes the fish alternate between white and purple.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Nuclear",
+    "rarity": "Mutation",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Nuclear is a Mutation which multiplies a Fish's sell value by 6×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Rainbow",
+    "rarity": "Mutation",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Rainbow is a Mutation which multiplies a Fish's sell value by 6×. Visually, the fish becomes partially transparent, with yellow, purple and green color.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Sand Castled",
+    "rarity": "Event",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Event fishing",
+    "description": "Sand Castled is a Mutation which multiplies a Fish's sell value by 6×. Visually, it causes the fish to have a sand-like texture with a sand castle at the front.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Snowman",
+    "rarity": "Event",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Event fishing",
+    "description": "Snowman is a Mutation which multiplies a Fish's sell value by 6×. Visually, it causes the fish to gain a snow texture with snowflake particle effects.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Spooky",
+    "rarity": "Event",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Event fishing",
+    "description": "Spooky is a Mutation which multiplies a Fish's sell value by 6×. Visually, it causes the fish to become purple with orange effects.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Squalled",
+    "rarity": "Mutation",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Squalled multiplies a fish's sell value by 6×. Visually, it causes the fish to become partially translucent with fog around the fish.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Toxic",
+    "rarity": "Mutation",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Toxic is a Mutation which multiplies a Fish's sell value by 6×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Vile",
+    "rarity": "Event",
+    "multiplier": "x6 Value",
+    "effect": "Multiplies sell value by 6×",
+    "bestFor": "Event fishing",
+    "description": "Vile is a Mutation which multiplies a Fish's sell value by 6×. Visually, it causes the fish to become partially translucent with a lime green tint, emitting oozing droplets and pulsing clouds of green smoke effects.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Anomalous",
+    "rarity": "Mutation",
+    "multiplier": "x5.55 Value",
+    "effect": "Multiplies sell value by 5.55×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Anomalous is a Mutation which multiplies a Fish's sell value by 5.55×. Visually, it causes the fish to become a light red color with red-to-white particles, each parts saturation is randomized based on the fish's weight.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Abyssal",
+    "rarity": "Mutation",
+    "multiplier": "x5.5 Value",
+    "effect": "Multiplies sell value by 5.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Abyssal is a Mutation which multiplies a Fish's sell value by 5.5×. Visually, it causes the fish to take on a bright blue to purple color and emit particles, each parts color is randomized between blue and purple based on the fish's weight, in addition to brightness.",
+    "icon": "🧬"
+  },
+  {
+    "name": "King's Blessing",
+    "rarity": "Mutation",
+    "multiplier": "x5.5 Value",
+    "effect": "Multiplies sell value by 5.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "King's Blessing is a Mutation which multiplies a Fish's sell value by 5.5×. Visually, it adds a crown hovering above the fish.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Mythical",
+    "rarity": "Mutation",
+    "multiplier": "x5.5 Value",
+    "effect": "Multiplies sell value by 5.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Mythical is a Mutation which multiplies a Fish's sell value by 5.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Ribboned",
+    "rarity": "Event",
+    "multiplier": "x5.5 Value",
+    "effect": "Multiplies sell value by 5.5×",
+    "bestFor": "Event fishing",
+    "description": "Ribboned multiplies a fish's sell value by 5.5×. Visually, it causes the fish to become pale pink and purple.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Wisp",
+    "rarity": "Admin",
+    "multiplier": "x5.5 Value",
+    "effect": "Multiplies sell value by 5.5×",
+    "bestFor": "Admin events",
+    "description": "Wisp is a Mutation which multiplies a Fish's sell value by 5.5×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Solar",
+    "rarity": "Mutation",
+    "multiplier": "x5.3 Value",
+    "effect": "Multiplies sell value by 5.3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Solar is a Mutation which multiplies a Fish's sell value by 5.3×. Visually, it causes the fish to become yellow with some translucent parts.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Clockwork",
+    "rarity": "Limited",
+    "multiplier": "x5.25 Value",
+    "effect": "Multiplies sell value by 5.25×",
+    "bestFor": "Limited-time events",
+    "description": "Clockwork is a Mutation which multiplies a Fish's sell value by 5.25×. Visually, it causes the fish to become shades of sepia, with glowing golden-brown gear shaped particles.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Glyphed",
+    "rarity": "Exclusive",
+    "multiplier": "x5.2 Value",
+    "effect": "Multiplies sell value by 5.2×",
+    "bestFor": "Exclusive sources",
+    "description": "Glyphed is a Mutation which multiplies a Fish's sell value by 5.2×.",
+    "icon": "🔒"
+  },
+  {
+    "name": "Nice",
+    "rarity": "Event",
+    "multiplier": "x5.2 Value",
+    "effect": "Multiplies sell value by 5.2×",
+    "bestFor": "Event fishing",
+    "description": "Nice multiplies a fish's sell value by 5.2×. Visually, it causes the fish to become multiple shades of green, with visual effects of the same color.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Spirit",
+    "rarity": "Mutation",
+    "multiplier": "x5.2 Value",
+    "effect": "Multiplies sell value by 5.2×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Spirit is a Mutation which multiplies a Fish's sell value by 5.2×. Visually, it causes the fish to become purple and slightly transparent.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Ashen Fortune",
+    "rarity": "Mutation",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Ashen Fortune is a Mutation which multiplies a Fish's sell value by 5×. Visually, it covers the fish in rock with cracks pulsing orange and blue.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Barnacle",
+    "rarity": "Mutation",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Barnacle is a Mutation which multiplies a Fish's sell value by 5×. Visually, it causes the fish to take on a yellow-brown color.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Baubled",
+    "rarity": "Event",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Event fishing",
+    "description": "Baubled multiplies a fish's sell value by 5×. Visually, it causes parts of the fish to become red, blue, yellow, green, white and gold.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Carrot",
+    "rarity": "Mutation",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Carrot is a Mutation which multiplies a Fish's sell value by 5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Colossal Ink",
+    "rarity": "Exclusive",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Exclusive sources",
+    "description": "Colossal Ink is a Mutation which multiplies a Fish's sell value by 5×.",
+    "icon": "🔒"
+  },
+  {
+    "name": "Cookie",
+    "rarity": "Event",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Event fishing",
+    "description": "Cookie is a Mutation which multiplies a Fish's sell value by 5×. Visually, it causes the fish to become brownish with white parts.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Corvid",
+    "rarity": "Exclusive",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Exclusive sources",
+    "description": "Corvid is a Mutation which multiplies a Fish's sell value by 5×. Visually, it causes the fish to change a blue-ish purple glowing sandy with rune-like particles around the fish.",
+    "icon": "🔒"
+  },
+  {
+    "name": "Creamsicle",
+    "rarity": "Event",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Event fishing",
+    "description": "Creamsicle is a Mutation which multiplies a Fish's sell value by 5×. Visually, it causes the fish to become white and shades of orange.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Electric Shock",
+    "rarity": "Mutation",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Electric Shock is a Mutation which multiplies a Fish's sell value by 5×. Visually, it causes the fish to appear black with purple lightning particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Emberflame",
+    "rarity": "Mutation",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Emberflame is a Mutation which multiplies a Fish's sell value by 5×. Visually, the fish takes on an orange glow.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Frosty the",
+    "rarity": "Event",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Event fishing",
+    "description": "Frosty the multiplies a fish's sell value by 5×. Visually, it causes the fish to gain a snowy texture, with snowflake effects, a carrot nose and glasses.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Galactic",
+    "rarity": "Exclusive",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Exclusive sources",
+    "description": "Galactic is a Mutation which multiplies a Fish's sell value by 5×.",
+    "icon": "🔒"
+  },
+  {
+    "name": "Gemstone",
+    "rarity": "Mutation",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Gemstone is a Mutation which multiplies a Fish's sell value by 5×. Visually, it causes the fish to become multi-colored glass.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Gingerbread",
+    "rarity": "Event",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Event fishing",
+    "description": "Gingerbread is a Mutation which multiplies a Fish's sell value by 5×. Visually, it causes the fish to become white and brown.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Greedy",
+    "rarity": "Mutation",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Greedy is a Mutation which multiplies a Fish's sell value by 5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Icicled",
+    "rarity": "Event",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Event fishing",
+    "description": "Icicled multiplies a fish's sell value by 5×. Visually, it causes the fish to gain an icy texture with snowflake effects.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Idol's Spirit",
+    "rarity": "Mutation",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Idol's Spirit multiplies a fish's sell value by 5×. Visually, it causes the fish to turn gray while having glowing eyes.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Levitas",
+    "rarity": "Mutation",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Levitas is a Mutation which multiplies a Fish's sell value by 5×. Visually, it causes the fish to become partially transparent a desaturated blue color with a very slight alternating brightness effect. If the fish has dedicated eye parts, they will glow a desaturated purple.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Lobster",
+    "rarity": "Limited",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Limited-time events",
+    "description": "Lobster is a Mutation which multiplies a Fish's sell value by 5×. Visually, the fish becomes a dark shade of red.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Merry",
+    "rarity": "Event",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Event fishing",
+    "description": "Merry is a Mutation which multiplies a Fish's sell value by 5×. Visually, it causes the fish to be given a 'Christmas tree' appearance with neon red, green, blue, yellow or pink lights.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Nico's Nyantics",
+    "rarity": "Mutation",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Nico's Nyantics is a Mutation which multiplies a Fish's sell value by 5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Nullified",
+    "rarity": "Exclusive",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Exclusive sources",
+    "description": "Nullified is a Mutation which multiplies a Fish's sell value by 5×.",
+    "icon": "🔒"
+  },
+  {
+    "name": "Nutty",
+    "rarity": "Event",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Event fishing",
+    "description": "Nutty multiplies a fish's sell value by 5×. Visually, it causes the fish to TBA.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Olympian Infliction",
+    "rarity": "Limited",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Limited-time events",
+    "description": "Olympian Infliction is a Mutation which multiplies a Fish's sell value by 5×. Visually, it causes the fish to turn violet with sparkles and smoke of the same hue emerging from the fish.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Paranormal",
+    "rarity": "Limited",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Limited-time events",
+    "description": "Paranormal is a Mutation which multiplies a Fish's sell value by 5×. Visually, it causes the fish to attain a rough blue texture, with white-blue particles and ghosts moving towards the center of the fish.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Peppermint",
+    "rarity": "Event",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Event fishing",
+    "description": "Peppermint is a Mutation which multiplies a Fish's sell value by 5×. Visually, it causes the fish to become white and coral.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Rainbow Cluster",
+    "rarity": "Mutation",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Rainbow Cluster is a Mutation which multiplies a Fish's sell value by 5×. Visually, it causes the fish to glow and cycle through pastel rainbow colors.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Sandstormy",
+    "rarity": "Admin",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Admin events",
+    "description": "Sandstormy is a Mutation which multiplies a Fish's sell value by 5×. Visually, it causes the fish to become sandy.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Sanguine",
+    "rarity": "Mutation",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Sanguine is a Mutation which multiplies a Fish's sell value by 5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Skeletal",
+    "rarity": "Mutation",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Skeletal is a Mutation which multiplies a Fish's sell value by 5×. Visually, it causes the fish to take on the appearance of a bone.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Terro",
+    "rarity": "Mutation",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Terro is a Mutation which multiplies a Fish's sell value by 5×. Visually, it causes the fish to appear dark brown with a stone-like texture.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Thankful",
+    "rarity": "Event",
+    "multiplier": "x5 Value",
+    "effect": "Multiplies sell value by 5×",
+    "bestFor": "Event fishing",
+    "description": "Thankful multiplies a fish's sell value by 5×. Visually, it causes the fish to TBD.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Electrified",
+    "rarity": "Mutation",
+    "multiplier": "x4.9 Value",
+    "effect": "Multiplies sell value by 4.9×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Electrified is a Mutation which multiplies a Fish's sell value by 4.9×. Visually, it causes the fish to glow yellow with yellow lightning particles around it.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Blossomed",
+    "rarity": "Mutation",
+    "multiplier": "x4.6 Value",
+    "effect": "Multiplies sell value by 4.6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Blossomed is a Mutation which multiplies a Fish's sell value by 4.6×. Visually, it causes the fish to appear partially covered with green foliage and brown wood.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Blackwater",
+    "rarity": "Mutation",
+    "multiplier": "x4.5 Value",
+    "effect": "Multiplies sell value by 4.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Blackwater is a Mutation which multiplies a Fish's sell value by 4.5×. Visually, it causes the fish to become dark blue and black.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Blarney",
+    "rarity": "Event",
+    "multiplier": "x4.5 Value",
+    "effect": "Multiplies sell value by 4.5×",
+    "bestFor": "Event fishing",
+    "description": "Blarney is a Mutation which multiplies a Fish's sell value by 4.5×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Bunny",
+    "rarity": "Event",
+    "multiplier": "x4.5 Value",
+    "effect": "Multiplies sell value by 4.5×",
+    "bestFor": "Event fishing",
+    "description": "Bunny is a Mutation which multiplies a Fish's sell value by 4.5×. Visually, it causes the fish to become beige and pastel pink with bunny ears added on top of the fish's head.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Clover",
+    "rarity": "Event",
+    "multiplier": "x4.5 Value",
+    "effect": "Multiplies sell value by 4.5×",
+    "bestFor": "Event fishing",
+    "description": "Clover is a Mutation which multiplies a Fish's sell value by 4.5×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Lost",
+    "rarity": "Mutation",
+    "multiplier": "x4.5 Value",
+    "effect": "Multiplies sell value by 4.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Lost is a Mutation which multiplies a Fish's sell value by 4.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Phantom",
+    "rarity": "Mutation",
+    "multiplier": "x4.5 Value",
+    "effect": "Multiplies sell value by 4.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Phantom is a Mutation which multiplies a Fish's sell value by 4.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Rose",
+    "rarity": "Event",
+    "multiplier": "x4.5 Value",
+    "effect": "Multiplies sell value by 4.5×",
+    "bestFor": "Event fishing",
+    "description": "Rose is a Mutation which multiplies a Fish's sell value by 4.5×. Visually, it causes the fish to take on a green foliage and red textures.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Wrath",
+    "rarity": "Mutation",
+    "multiplier": "x4.5 Value",
+    "effect": "Multiplies sell value by 4.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Wrath is a Mutation which multiplies a Fish's sell value by 4.5×. Visually, it causes the fish to emit a purple aura.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Harmonized",
+    "rarity": "Mutation",
+    "multiplier": "x4.2 Value",
+    "effect": "Multiplies sell value by 4.2×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Harmonized is a Mutation which multiplies a Fish's sell value by 4.2×. Visually, it causes the fish to change between light blue and light purple, with music note and feather particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Amped",
+    "rarity": "Event",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Event fishing",
+    "description": "Amped is a Mutation which multiplies a Fish's sell value by 4×. Visually, it causes the fish to take faint white tint with note particles.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Atlantean",
+    "rarity": "Mutation",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Atlantean is a Mutation which multiplies a Fish's sell value by 4×. Visually, it causes the fish to appear a dark cyan color, with sparkling particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Blue Moon",
+    "rarity": "Mutation",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Blue Moon is a Mutation which multiplies a Fish's sell value by 4×. Visually, parts of the fish become light and navy blue.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Boreal",
+    "rarity": "Mutation",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Boreal is a Mutation which multiplies a Fish's sell value by 4×. Visually, it causes the fish to become a darker version of Oak.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Bubblegum",
+    "rarity": "Mutation",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Bubblegum is a Mutation which multiplies a Fish's sell value by 4×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Celestial",
+    "rarity": "Mutation",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Celestial is a Mutation which multiplies a Fish's sell value by 4×. Visually, it causes the fish to turn golden and emit yellow sparkles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Cracked",
+    "rarity": "Mutation",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Cracked is a Mutation which multiplies a Fish's sell value by 4×. Visually, it causes the fish to appear different combinations of navy blue and yellow.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Crimson",
+    "rarity": "Mutation",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Crimson is a Mutation which multiplies a Fish's sell value by 4×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Cursed",
+    "rarity": "Mutation",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Cursed is a Mutation which multiplies a Fish's sell value by 4×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Doomsday",
+    "rarity": "Admin",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Admin events",
+    "description": "Doomsday is a Mutation which multiplies a Fish's sell value by 4×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Easter",
+    "rarity": "Event",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Event fishing",
+    "description": "Easter is a Mutation which multiplies a Fish's sell value by 4×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Entrenched",
+    "rarity": "Mutation",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Entrenched is a Mutation which multiplies a Fish's sell value by 4×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Firework",
+    "rarity": "Event",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Event fishing",
+    "description": "Firework is a Mutation which multiplies a Fish's sell value by 4×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Fungal",
+    "rarity": "Mutation",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Fungal is a Mutation which multiplies a Fish's sell value by 4×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Hades' Infliction",
+    "rarity": "Limited",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Limited-time events",
+    "description": "Hades' Infliction is a Mutation which multiplies a Fish's sell value by 4×. Visually, it causes the fish to turn dark purple with sparkles and smoke of the same hue emerging from the fish.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Lovestruck",
+    "rarity": "Event",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Event fishing",
+    "description": "Lovestruck is a Mutation which multiplies a Fish's sell value by 4×. Visually, it causes the fish to appear white and light pink with no effects.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Lumpy",
+    "rarity": "Mutation",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Lumpy is a Mutation which multiplies a Fish's sell value by 4×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Marrow",
+    "rarity": "Mutation",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Marrow is a Mutation which multiplies a Fish's sell value by 4×. Visually, it causes the fish to be brown with a stone-like texture.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Moon-Kissed",
+    "rarity": "Mutation",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Moon-Kissed is a Mutation which multiplies a Fish's sell value by 4×. Visually, it causes the fish to turn light-blue and emit a shimmering/sparkling particle effect.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Pumpkin",
+    "rarity": "Event",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Event fishing",
+    "description": "Pumpkin is a Mutation which multiplies a Fish's sell value by 4×. Visually, it causes the fish to become orange with some parts being green and having grassy texture.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Revitalized",
+    "rarity": "Mutation",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Revitalized is a Mutation which multiplies a Fish's sell value by 4×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Rewind",
+    "rarity": "Limited",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Limited-time events",
+    "description": "Rewind multiplies a fish's sell value by 4×. Visually, it causes the fish to TBD.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Rockstar",
+    "rarity": "Mutation",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Rockstar is a Mutation which multiplies a Fish's sell value by 4×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Stardust",
+    "rarity": "Limited",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Limited-time events",
+    "description": "Stardust is a Mutation which multiplies a Fish's sell value by 4×.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Tiki",
+    "rarity": "Event",
+    "multiplier": "x4 Value",
+    "effect": "Multiplies sell value by 4×",
+    "bestFor": "Event fishing",
+    "description": "Tiki is a Mutation which multiplies a Fish's sell value by 4×. Visually, it causes the fish to have a brown wood texture. There is a particle on the fish that resembles a tiki mask.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Zeus's Infliction",
+    "rarity": "Limited",
+    "multiplier": "x3.8 Value",
+    "effect": "Multiplies sell value by 3.8×",
+    "bestFor": "Limited-time events",
+    "description": "Zeus's Infliction is a Mutation which multiplies a Fish's sell value by 3.8×. Visually, it causes the fish to turn bronze yellow with sparkles and smoke of the same hue emerging from the fish.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Aureolin",
+    "rarity": "Mutation",
+    "multiplier": "x3.5 Value",
+    "effect": "Multiplies sell value by 3.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Aureolin is a Mutation which multiplies a Fish's sell value by 3.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Beach Ball",
+    "rarity": "Event",
+    "multiplier": "x3.5 Value",
+    "effect": "Multiplies sell value by 3.5×",
+    "bestFor": "Event fishing",
+    "description": "Beach Ball is a Mutation which multiplies a Fish's sell value by 3.5×. Visually, it causes the fish to become red and white, with blue and yellow accents.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Bedazzled",
+    "rarity": "Mutation",
+    "multiplier": "x3.5 Value",
+    "effect": "Multiplies sell value by 3.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Bedazzled multiplies a fish's sell value by 3.5×. Visually, it causes the fish to Huh",
+    "icon": "🧬"
+  },
+  {
+    "name": "Brined",
+    "rarity": "Mutation",
+    "multiplier": "x3.5 Value",
+    "effect": "Multiplies sell value by 3.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Brined is a Mutation which multiplies a Fish's sell value by 3.5×. Visually, it causes the fish to glow neon teal and green.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Crystalized",
+    "rarity": "Mutation",
+    "multiplier": "x3.5 Value",
+    "effect": "Multiplies sell value by 3.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Crystalized is a Mutation which multiplies a Fish's sell value by 3.5×. Visually, it causes the fish to glow red in color.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Dreaming",
+    "rarity": "Limited",
+    "multiplier": "x3.5 Value",
+    "effect": "Multiplies sell value by 3.5×",
+    "bestFor": "Limited-time events",
+    "description": "Dreaming is a Mutation which multiplies a Fish's sell value by 3.5×. Visually, it causes the fish to take on a pink foliage texture.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Lucid",
+    "rarity": "Mutation",
+    "multiplier": "x3.5 Value",
+    "effect": "Multiplies sell value by 3.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Lucid is a Mutation which multiplies a Fish's sell value by 3.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Poseidon's Infliction",
+    "rarity": "Limited",
+    "multiplier": "x3.5 Value",
+    "effect": "Multiplies sell value by 3.5×",
+    "bestFor": "Limited-time events",
+    "description": "Poseidon's Infliction is a Mutation which multiplies a Fish's sell value by 3.5×. Visually, it causes the fish to turn navy blue with sparkles and smoke of the same hue emerging from the fish.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Solarblaze",
+    "rarity": "Mutation",
+    "multiplier": "x3.5 Value",
+    "effect": "Multiplies sell value by 3.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Solarblaze is a Mutation which multiplies a Fish's sell value by 3.5×. Visually, it causes the fish to glow red and orange while emitting flame particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Vined",
+    "rarity": "Mutation",
+    "multiplier": "x3.5 Value",
+    "effect": "Multiplies sell value by 3.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Vined is a Mutation which multiplies a Fish's sell value by 3.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Fossilized",
+    "rarity": "Mutation",
+    "multiplier": "x3.3 Value",
+    "effect": "Multiplies sell value by 3.3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Fossilized is a Mutation which multiplies a Fish's sell value by 3.3×. Visually, it causes the fish to take on a purple neon appearance with rune particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Apollo's Infliction",
+    "rarity": "Limited",
+    "multiplier": "x3.2 Value",
+    "effect": "Multiplies sell value by 3.2×",
+    "bestFor": "Limited-time events",
+    "description": "Apollo's Infliction is a Mutation which multiplies a Fish's sell value by 3.2×. Visually, it causes the fish to turn dark beige with sparkles and smoke of the same hue emerging from the fish.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Mesmerized",
+    "rarity": "Limited",
+    "multiplier": "x3.2 Value",
+    "effect": "Multiplies sell value by 3.2×",
+    "bestFor": "Limited-time events",
+    "description": "Mesmerized is a Mutation which multiplies a Fish's sell value by 3.2×. Visually, it causes the fish to become a strong yellow color, with recurring star-like particles around it.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Minty",
+    "rarity": "Event",
+    "multiplier": "x3.2 Value",
+    "effect": "Multiplies sell value by 3.2×",
+    "bestFor": "Event fishing",
+    "description": "Minty is a Mutation which multiplies a Fish's sell value by 3.2×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Astral",
+    "rarity": "Limited",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Limited-time events",
+    "description": "Astral is a Mutation which multiplies a Fish's sell value by 3×.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Aurulent",
+    "rarity": "Mutation",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Aurulent is a Mutation which multiplies a Fish's sell value by 3×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Awesome",
+    "rarity": "Event",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Event fishing",
+    "description": "Awesome is a Mutation which multiplies a Fish's sell value by 3×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Bellona's Infliction",
+    "rarity": "Limited",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Limited-time events",
+    "description": "Bellona's Infliction is a Mutation which multiplies a Fish's sell value by 3×. Visually, it causes the fish to turn burgundy with sparkles and smoke of the same hue emerging from the fish.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Blighted",
+    "rarity": "Mutation",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Blighted is a Mutation which multiplies a Fish's sell value by 3×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Brother",
+    "rarity": "Limited",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Limited-time events",
+    "description": "Brother is a Mutation which multiplies a Fish's sell value by 3×. Visually, it causes the fish to appear light and dark blue.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Brown Wood",
+    "rarity": "Mutation",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Brown Wood is a Mutation which multiplies a Fish's sell value by 3×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Ember",
+    "rarity": "Mutation",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Ember is a Mutation which multiplies a Fish's sell value by 3×. Visually, it causes the fish to appear two shades of orange.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Floatie",
+    "rarity": "Event",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Event fishing",
+    "description": "Floatie is a Mutation which multiplies a Fish's sell value by 3×. Visually, it causes the fish to cycle through different colors relevant to the Floatie Rod.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Ghastly",
+    "rarity": "Event",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Event fishing",
+    "description": "Ghastly is a Mutation which multiplies a Fish's sell value by 3×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Green Leaf",
+    "rarity": "Mutation",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Green Leaf is a Mutation which multiplies a Fish's sell value by 3×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Hexed",
+    "rarity": "Mutation",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Hexed is a Mutation which multiplies a Fish's sell value by 3×. Visually, it causes the fish to take on a dark red hue and emit lightning particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Mother Nature",
+    "rarity": "Mutation",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Mother Nature is a Mutation which multiplies a Fish's sell value by 3×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Pirouette",
+    "rarity": "Limited",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Limited-time events",
+    "description": "Pirouette multiplies a fish's sell value by 3×. Visually, it causes the fish to become dark and shadowy, with red glowing spikes bursting outward, accompanied by swirling black smoke and crimson energy particles.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Quiet",
+    "rarity": "Limited",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Limited-time events",
+    "description": "Quiet is a Mutation which multiplies a Fish's sell value by 3×. Visually, it causes the fish to take on a dark blue hue.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Scavenged",
+    "rarity": "Mutation",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Scavenged is a Mutation which multiplies a Fish's sell value by 3×. Visually, it causes the fish to become primarily black with an accent of a light blue glow.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Scorched",
+    "rarity": "Mutation",
+    "multiplier": "x3 Value",
+    "effect": "Multiplies sell value by 3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Scorched is a Mutation which multiplies a Fish's sell value by 3×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Sinister",
+    "rarity": "Event",
+    "multiplier": "x2.9 Value",
+    "effect": "Multiplies sell value by 2.9×",
+    "bestFor": "Event fishing",
+    "description": "Sinister is a Mutation which multiplies a Fish's sell value by 2.9×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Kaito's Blessing",
+    "rarity": "Mutation",
+    "multiplier": "x2.8 Value",
+    "effect": "Multiplies sell value by 2.8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Kaito's Blessing multiplies a fish's sell value by 2.8×. Visually, it causes the fish to take on a wooden texture with red parts.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Honey",
+    "rarity": "Mutation",
+    "multiplier": "x2.6 Value",
+    "effect": "Multiplies sell value by 2.6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Honey is a Mutation which multiplies a Fish's sell value by 2.6×. Visually, it causes the fish to become partially translucent and taking on an orange and yellow texture.",
+    "icon": "🧬"
+  },
+  {
+    "name": "New Years",
+    "rarity": "Event",
+    "multiplier": "x2.6 Value",
+    "effect": "Multiplies sell value by 2.6×",
+    "bestFor": "Event fishing",
+    "description": "New Years is a Mutation which multiplies a Fish's sell value by 2.6×. Visually, it causes the fish to become black and yellow with yellow firework effects.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Alpha",
+    "rarity": "Attribute",
+    "multiplier": "x2.5 Value",
+    "effect": "Multiplies sell value by 2.5×",
+    "bestFor": "Stacking with any mutation",
+    "description": "Alpha is an attribute which multiplies a fish's C$ value by 2.5×. Visually, it changes the colorway of the fish.",
+    "icon": "✨"
+  },
+  {
+    "name": "Aureate",
+    "rarity": "Mutation",
+    "multiplier": "x2.5 Value",
+    "effect": "Multiplies sell value by 2.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Aureate is a Mutation which multiplies a Fish's sell value by 2.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Batty",
+    "rarity": "Event",
+    "multiplier": "x2.5 Value",
+    "effect": "Multiplies sell value by 2.5×",
+    "bestFor": "Event fishing",
+    "description": "Batty is a Mutation which multiplies a Fish's sell value by 2.5×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Botanic",
+    "rarity": "Admin",
+    "multiplier": "x2.5 Value",
+    "effect": "Multiplies sell value by 2.5×",
+    "bestFor": "Admin events",
+    "description": "Botanic is a Mutation which multiplies a Fish's sell value by 2.5×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Chocolate",
+    "rarity": "Event",
+    "multiplier": "x2.5 Value",
+    "effect": "Multiplies sell value by 2.5×",
+    "bestFor": "Event fishing",
+    "description": "Chocolate is a Mutation which multiplies a Fish's sell value by 2.5×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Gifted",
+    "rarity": "Event",
+    "multiplier": "x2.5 Value",
+    "effect": "Multiplies sell value by 2.5×",
+    "bestFor": "Event fishing",
+    "description": "Gifted multiplies a fish's sell value by 2.5×. There are no visual changes.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Lunar",
+    "rarity": "Mutation",
+    "multiplier": "x2.5 Value",
+    "effect": "Multiplies sell value by 2.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Lunar is a Mutation which multiplies a Fish's sell value by 2.5×. Visually, it causes the fish to glow yellow and blue with a ring around the fish resembling a glowing asteroid belt.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Marshmallow",
+    "rarity": "Event",
+    "multiplier": "x2.5 Value",
+    "effect": "Multiplies sell value by 2.5×",
+    "bestFor": "Event fishing",
+    "description": "Marshmallow is a Mutation which multiplies a Fish's sell value by 2.5×. Visually, it causes the fish to become light lavender and off-white.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Midas",
+    "rarity": "Mutation",
+    "multiplier": "x2.5 Value",
+    "effect": "Multiplies sell value by 2.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Midas is a Mutation which multiplies a Fish's sell value by 2.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Naughty",
+    "rarity": "Event",
+    "multiplier": "x2.5 Value",
+    "effect": "Multiplies sell value by 2.5×",
+    "bestFor": "Event fishing",
+    "description": "Naughty multiplies a fish's sell value by 2.5×. Visually, it causes the fish to become multiple shades of red, with visual effects of the same color.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Purified",
+    "rarity": "Mutation",
+    "multiplier": "x2.5 Value",
+    "effect": "Multiplies sell value by 2.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Purified is a Mutation which multiplies a Fish's sell value by 2.5×. Visually, it causes the fish to appear brighter.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Skrunkly",
+    "rarity": "Mutation",
+    "multiplier": "x2.5 Value",
+    "effect": "Multiplies sell value by 2.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Skrunkly is a Mutation which multiplies a Fish's sell value by 2.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Sludged",
+    "rarity": "Mutation",
+    "multiplier": "x2.5 Value",
+    "effect": "Multiplies sell value by 2.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Sludged is a Mutation which multiplies a Fish's sell value by 2.5×. Visually, it causes the fish to take on a wispy purple color.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Splashed",
+    "rarity": "Event",
+    "multiplier": "x2.5 Value",
+    "effect": "Multiplies sell value by 2.5×",
+    "bestFor": "Event fishing",
+    "description": "Splashed is a Mutation which multiplies a Fish's sell value by 2.5×. Visually, it causes the fish to become light blue with blue swirl particles surrounding it.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Webbed",
+    "rarity": "Event",
+    "multiplier": "x2.5 Value",
+    "effect": "Multiplies sell value by 2.5×",
+    "bestFor": "Event fishing",
+    "description": "Webbed multiplies a fish's sell value by 2.5×. Visually, it causes the fish to become gray with web-like texture.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Festive",
+    "rarity": "Event",
+    "multiplier": "x2.4 Value",
+    "effect": "Multiplies sell value by 2.4×",
+    "bestFor": "Event fishing",
+    "description": "Festive is a Mutation which multiplies a Fish's sell value by 2.4×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Sleet",
+    "rarity": "Mutation",
+    "multiplier": "x2.4 Value",
+    "effect": "Multiplies sell value by 2.4×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Sleet is a Mutation which multiplies a Fish's sell value by 2.4×. Visually, it causes the fish to appear metallic and bluish-white.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Oak",
+    "rarity": "Admin",
+    "multiplier": "x2.3 Value",
+    "effect": "Multiplies sell value by 2.3×",
+    "bestFor": "Admin events",
+    "description": "Oak is a Mutation which multiplies a Fish's sell value by 2.3×. Visually, it causes the fish parts to become wood.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Jolly",
+    "rarity": "Event",
+    "multiplier": "x2.2 Value",
+    "effect": "Multiplies sell value by 2.2×",
+    "bestFor": "Event fishing",
+    "description": "Jolly is a Mutation which multiplies a Fish's sell value by 2.2×. It is exclusive to the Fischmas 1 event. Visually, the fish are given a 'Christmas tree' appearance with neon red, green, blue or yellow lights.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Electric",
+    "rarity": "Mutation",
+    "multiplier": "x2.1 Value",
+    "effect": "Multiplies sell value by 2.1×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Electric is a Mutation which multiplies a Fish's sell value by 2.1×. Visually, it causes the fish to emit electric sparks.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Aurelian",
+    "rarity": "Mutation",
+    "multiplier": "x2 Value",
+    "effect": "Multiplies sell value by 2×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Aurelian is a Mutation which multiplies a Fish's sell value by 2×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Beachy",
+    "rarity": "Event",
+    "multiplier": "x2 Value",
+    "effect": "Multiplies sell value by 2×",
+    "bestFor": "Event fishing",
+    "description": "Beachy is a Mutation which multiplies a Fish's sell value by 2×. It causes the fish to take on a sandy and neon blue appearance. The blue parts can have a between a darker or a lighter tone each time the fish is held.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Candy",
+    "rarity": "Event",
+    "multiplier": "x2 Value",
+    "effect": "Multiplies sell value by 2×",
+    "bestFor": "Event fishing",
+    "description": "Candy is a Mutation which multiplies a Fish's sell value by 2×. Visually, it causes the fish to appear different types of pink.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Forgotten",
+    "rarity": "Mutation",
+    "multiplier": "x2 Value",
+    "effect": "Multiplies sell value by 2×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Forgotten is a Mutation which multiplies a Fish's sell value by 2×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Honked",
+    "rarity": "Limited",
+    "multiplier": "x2 Value",
+    "effect": "Multiplies sell value by 2×",
+    "bestFor": "Limited-time events",
+    "description": "Honked is a Mutation which multiplies a Fish's sell value by 2×. Visually, it causes the fish to have a clown hat on its head.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Lightning",
+    "rarity": "Mutation",
+    "multiplier": "x2 Value",
+    "effect": "Multiplies sell value by 2×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Lightning is a Mutation which multiplies a Fish's sell value by 2×. Visually, it causes the fish to have lightning particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Mace",
+    "rarity": "Admin",
+    "multiplier": "x2 Value",
+    "effect": "Multiplies sell value by 2×",
+    "bestFor": "Admin events",
+    "description": "Mace is a Mutation which multiplies a Fish's sell value by 2×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Shady",
+    "rarity": "Mutation",
+    "multiplier": "x2 Value",
+    "effect": "Multiplies sell value by 2×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Shady is a Mutation which multiplies a Fish's sell value by 2×. Visually, it causes the fish to take on rough gray and brown colors.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Smurf",
+    "rarity": "Event",
+    "multiplier": "x2 Value",
+    "effect": "Multiplies sell value by 2×",
+    "bestFor": "Event fishing",
+    "description": "Smurf is a Mutation which multiplies a Fish's sell value by 2×.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Coral",
+    "rarity": "Mutation",
+    "multiplier": "x1.8 Value",
+    "effect": "Multiplies sell value by 1.8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Coral is a Mutation which multiplies a Fish's sell value by 1.8×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Silver",
+    "rarity": "Mutation",
+    "multiplier": "x1.8 Value",
+    "effect": "Multiplies sell value by 1.8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Silver is a Mutation which multiplies a Fish's sell value by 1.8×. Visually, it causes the fish to appear silver-colored with a slight shine to it.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Studded",
+    "rarity": "Mutation",
+    "multiplier": "x1.8 Value",
+    "effect": "Multiplies sell value by 1.8×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Studded is a Mutation which multiplies a Fish's sell value by 1.8×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Glossy",
+    "rarity": "Mutation",
+    "multiplier": "x1.6 Value",
+    "effect": "Multiplies sell value by 1.6×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Glossy is a Mutation which multiplies a Fish's sell value by 1.6×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Albino",
+    "rarity": "Mutation",
+    "multiplier": "x1.5 Value",
+    "effect": "Multiplies sell value by 1.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Albino is a Mutation which multiplies a Fish's sell value by 1.5×. Visually, the fish takes on an all-white appearance.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Aurous",
+    "rarity": "Mutation",
+    "multiplier": "x1.5 Value",
+    "effect": "Multiplies sell value by 1.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Aurous is a Mutation which multiplies a Fish's sell value by 1.5×. Visually, it causes the fish to take on a Aurous color and emit square particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Cement",
+    "rarity": "Mutation",
+    "multiplier": "x1.5 Value",
+    "effect": "Multiplies sell value by 1.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Cement is a Mutation which multiplies a Fish's sell value by 1.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Darkened",
+    "rarity": "Mutation",
+    "multiplier": "x1.5 Value",
+    "effect": "Multiplies sell value by 1.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Darkened is a Mutation which multiplies a Fish's sell value by 1.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Frozen",
+    "rarity": "Mutation",
+    "multiplier": "x1.5 Value",
+    "effect": "Multiplies sell value by 1.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Frozen is a Mutation which multiplies a Fish's sell value by 1.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Mosaic",
+    "rarity": "Mutation",
+    "multiplier": "x1.5 Value",
+    "effect": "Multiplies sell value by 1.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Mosaic is a Mutation which multiplies a Fish's sell value by 1.5×. Visually, it causes different sections of the fish to take on randomized colors.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Tanned",
+    "rarity": "Event",
+    "multiplier": "x1.5 Value",
+    "effect": "Multiplies sell value by 1.5×",
+    "bestFor": "Event fishing",
+    "description": "Tanned is a Mutation which multiplies a Fish's sell value by 1.5×. Visually, it causes the fish to shades of dark orange.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Negative",
+    "rarity": "Mutation",
+    "multiplier": "x1.3 Value",
+    "effect": "Multiplies sell value by 1.3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Negative is a Mutation which multiplies a Fish's sell value by 1.3×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Translucent",
+    "rarity": "Mutation",
+    "multiplier": "x1.3 Value",
+    "effect": "Multiplies sell value by 1.3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Translucent is a Mutation which multiplies a Fish's sell value by 1.3×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Fixer",
+    "rarity": "Event",
+    "multiplier": "x1.25 Value",
+    "effect": "Multiplies sell value by 1.25×",
+    "bestFor": "Event fishing",
+    "description": "Fixer is a Mutation which multiplies a Fish's sell value by 1.25×. Visually, it causes the fish to become a shade of light blue/baby blue with white accents.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Mission Specialist",
+    "rarity": "Event",
+    "multiplier": "x1.25 Value",
+    "effect": "Multiplies sell value by 1.25×",
+    "bestFor": "Event fishing",
+    "description": "Mission Specialist is a Mutation which multiplies a Fish's sell value by 1.25×. Visually, it causes the fish to become a shade of cream orange/light orange with white accents.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Paleontologist",
+    "rarity": "Event",
+    "multiplier": "x1.25 Value",
+    "effect": "Multiplies sell value by 1.25×",
+    "bestFor": "Event fishing",
+    "description": "Paleontologist is a Mutation which multiplies a Fish's sell value by 1.25×. Visually, it causes the fish to take on white and pink colors.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Amber",
+    "rarity": "Mutation",
+    "multiplier": "x1.2 Value",
+    "effect": "Multiplies sell value by 1.2×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Amber is a Mutation which multiplies a Fish's sell value by 1.2×. Visually, it causes the fish to take on grey and orange colors, in addition to becoming trapped in amber.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Sandy",
+    "rarity": "Mutation",
+    "multiplier": "x1.2 Value",
+    "effect": "Multiplies sell value by 1.2×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Sandy is a Mutation which multiplies a Fish's C$ value by 1.2×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Stone",
+    "rarity": "Mutation",
+    "multiplier": "x1.1 Value",
+    "effect": "Multiplies sell value by 1.1×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Stone is a Mutation which multiplies a Fish's sell value by 1.1×. Visually, it causes the fish to take on a stone texture.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Corn",
+    "rarity": "Event",
+    "multiplier": "x1.02 Value",
+    "effect": "Multiplies sell value by 1.02×",
+    "bestFor": "Event fishing",
+    "description": "Corn multiplies a fish's sell value by 1.02×. Visually, it causes the fish to become bright yellow with some parts being green.",
+    "icon": "🎉"
+  },
+  {
+    "name": "Lightened",
+    "rarity": "Admin",
+    "multiplier": "x1.01 Value",
+    "effect": "Multiplies sell value by 1.01×",
+    "bestFor": "Admin events",
+    "description": "Lightened is a Mutation which multiplies a Fish's sell value by 1.01×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Blue",
+    "rarity": "Admin",
+    "multiplier": "x1 Value",
+    "effect": "Multiplies sell value by 1×",
+    "bestFor": "Admin events",
+    "description": "Blue is a Mutation which multiplies a Fish's sell value by 1×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Fabricated",
+    "rarity": "Admin",
+    "multiplier": "x1 Value",
+    "effect": "Multiplies sell value by 1×",
+    "bestFor": "Admin events",
+    "description": "Fabricated is a Mutation which multiplies a Fish's sell value by 1×. Visually, it causes the fish to gain a cloth-like texture.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Female",
+    "rarity": "Admin",
+    "multiplier": "x1 Value",
+    "effect": "Multiplies sell value by 1×",
+    "bestFor": "Admin events",
+    "description": "Female multiplies a fish's sell value by 1×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Green",
+    "rarity": "Admin",
+    "multiplier": "x1 Value",
+    "effect": "Multiplies sell value by 1×",
+    "bestFor": "Admin events",
+    "description": "Green is a Mutation which multiplies a Fish's sell value by 1×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Neon",
+    "rarity": "Exclusive",
+    "multiplier": "x1 Value",
+    "effect": "Multiplies sell value by 1×",
+    "bestFor": "Exclusive sources",
+    "description": "Neon is a Mutation which multiplies a Fish's sell value by 1×.",
+    "icon": "🔒"
+  },
+  {
+    "name": "Pink",
+    "rarity": "Mutation",
+    "multiplier": "x1 Value",
+    "effect": "Multiplies sell value by 1×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Pink is a Mutation which multiplies a Fish's sell value by 1×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Red",
+    "rarity": "Admin",
+    "multiplier": "x1 Value",
+    "effect": "Multiplies sell value by 1×",
+    "bestFor": "Admin events",
+    "description": "Red is a Mutation which multiplies a Fish's sell value by 1×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Seasonal",
+    "rarity": "Mutation",
+    "multiplier": "x1 Value",
+    "effect": "Multiplies sell value by 1×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Seasonal multiplies a fish's sell value by 1×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Upside-Down",
+    "rarity": "Limited",
+    "multiplier": "x1 Value",
+    "effect": "Multiplies sell value by 1×",
+    "bestFor": "Limited-time events",
+    "description": "Upside-Down is a Mutation which multiplies a Fish's sell value by 1×.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Yellow",
+    "rarity": "Admin",
+    "multiplier": "x1 Value",
+    "effect": "Multiplies sell value by 1×",
+    "bestFor": "Admin events",
+    "description": "Yellow is a Mutation which multiplies a Fish's sell value by 1×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Poisoned",
+    "rarity": "Mutation",
+    "multiplier": "x0.9 Value",
+    "effect": "Multiplies sell value by 0.9×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Poisoned is a Mutation which multiplies a Fish's sell value by 0.9×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Rotting",
+    "rarity": "Mutation",
+    "multiplier": "x0.88 Value",
+    "effect": "Multiplies sell value by 0.88×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Rotting is a Mutation which multiplies a Fish's sell value by 0.88×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Rusty",
+    "rarity": "Mutation",
+    "multiplier": "x0.7 Value",
+    "effect": "Multiplies sell value by 0.7×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Rusty is a Mutation which multiplies a Fish's sell value by 0.7×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "67",
+    "rarity": "Admin",
+    "multiplier": "x0.67 Value",
+    "effect": "Multiplies sell value by 0.67×",
+    "bestFor": "Admin events",
+    "description": "67 is a Mutation which multiplies a Fish's sell value by 0.67×. Visually, it causes the fish to turn purple, with \"67\" in different fonts floating around the fish.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Possessed",
+    "rarity": "Attribute",
+    "multiplier": "x0.666 Value",
+    "effect": "Multiplies sell value by 0.666×",
+    "bestFor": "Stacking with any mutation",
+    "description": "Possessed multiplies a fish's sell value by 0.666×. There are no visual changes.",
+    "icon": "✨"
+  },
+  {
+    "name": "Rooted",
+    "rarity": "Admin",
+    "multiplier": "x0.66 Value",
+    "effect": "Multiplies sell value by 0.66×",
+    "bestFor": "Admin events",
+    "description": "Rooted is a Mutation which multiplies a Fish's sell value by 0.66×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Soulless",
+    "rarity": "Admin",
+    "multiplier": "x0.66 Value",
+    "effect": "Multiplies sell value by 0.66×",
+    "bestFor": "Admin events",
+    "description": "Soulless is a Mutation which multiplies a Fish's sell value by 0.66×.",
+    "icon": "🛠️"
+  },
+  {
+    "name": "Charred",
+    "rarity": "Mutation",
+    "multiplier": "x0.5 Value",
+    "effect": "Multiplies sell value by 0.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Charred is a Mutation which multiplies a Fish's sell value by 0.5×. Visually, it causes the fish to appear burnt and blackened.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Unlucky",
+    "rarity": "Mutation",
+    "multiplier": "x0.5 Value",
+    "effect": "Multiplies sell value by 0.5×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Unlucky is a Mutation which multiplies a Fish's sell value by 0.5×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Decayed",
+    "rarity": "Mutation",
+    "multiplier": "x0.45 Value",
+    "effect": "Multiplies sell value by 0.45×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Decayed is a Mutation which multiplies a Fish's sell value by 0.45×. Visually, it causes the fish to become dark brown.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Dirty",
+    "rarity": "Mutation",
+    "multiplier": "x0.3 Value",
+    "effect": "Multiplies sell value by 0.3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Dirty is a Mutation which multiplies a Fish's sell value by 0.3×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Noxious",
+    "rarity": "Mutation",
+    "multiplier": "x0.3 Value",
+    "effect": "Multiplies sell value by 0.3×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Noxious is a Mutation which multiplies a Fish's sell value by 0.3×. Visually, it causes the fish to have purple obsidian texture with bubble particles.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Husk",
+    "rarity": "Mutation",
+    "multiplier": "x0.14 Value",
+    "effect": "Multiplies sell value by 0.14×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Husk is a Mutation which multiplies a Fish's sell value by 0.14×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Exploded",
+    "rarity": "Mutation",
+    "multiplier": "x0.1 Value",
+    "effect": "Multiplies sell value by 0.1×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Exploded is a Mutation which multiplies a Fish's sell value by 0.1×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Part",
+    "rarity": "Limited",
+    "multiplier": "x0.01 Value",
+    "effect": "Multiplies sell value by 0.01×",
+    "bestFor": "Limited-time events",
+    "description": "Part is a Mutation which multiplies a Fish's sell value by 0.01×. Visually, it causes the fish to take on a base Roblox studs texture.",
+    "icon": "⏳"
+  },
+  {
+    "name": "Glitched",
+    "rarity": "Attribute",
+    "multiplier": "x0 Value",
+    "effect": "Multiplies sell value by 0×",
+    "bestFor": "Stacking with any mutation",
+    "description": "Glitched is an Attribute which multiplies a Fish's C$ value by 0×. There are no visual changes.",
+    "icon": "✨"
+  },
+  {
+    "name": "Pancake",
+    "rarity": "Mutation",
+    "multiplier": "x0 Value",
+    "effect": "Multiplies sell value by 0×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Pancake is a Mutation which multiplies a Fish's sell value by 0×.",
+    "icon": "🧬"
+  },
+  {
+    "name": "Unsellable",
+    "rarity": "Mutation",
+    "multiplier": "x0 Value",
+    "effect": "Multiplies sell value by 0×",
+    "bestFor": "Appraising & natural catches",
+    "description": "Unsellable multiplies a fish's sell value by 0×. There are no visual changes. As the name suggests, the player is unable to sell or appraise fish possessing this mutation.",
+    "icon": "🧬"
   }
 ]
